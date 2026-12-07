@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T17:22:02.099854",
-  "total_count": 365,
+  "last_updated": "2026-12-07T01:25:30.167122",
+  "total_count": 345,
   "cities_covered": 33,
   "pharmacies": [
     {
@@ -21,7 +21,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_2",
@@ -41,7 +41,7 @@
       "is_open": true,
       "latitude": 33.5740279,
       "longitude": -7.5113608,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_3",
@@ -61,7 +61,7 @@
       "is_open": true,
       "latitude": 33.61594598047884,
       "longitude": -7.484015618520685,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_4",
@@ -81,7 +81,7 @@
       "is_open": true,
       "latitude": 33.60272239024205,
       "longitude": -7.639296193999412,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_5",
@@ -101,7 +101,7 @@
       "is_open": true,
       "latitude": 33.54992732416228,
       "longitude": -7.581996734557894,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_6",
@@ -121,7 +121,7 @@
       "is_open": true,
       "latitude": 33.59200088890655,
       "longitude": -7.51968526115206,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_7",
@@ -141,7 +141,7 @@
       "is_open": true,
       "latitude": 33.555903,
       "longitude": -7.552163,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_8",
@@ -161,7 +161,7 @@
       "is_open": true,
       "latitude": 33.5823471,
       "longitude": -7.530336,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_9",
@@ -181,7 +181,7 @@
       "is_open": true,
       "latitude": 33.5553578,
       "longitude": -7.6899021,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_10",
@@ -201,7 +201,7 @@
       "is_open": true,
       "latitude": 33.61635191295379,
       "longitude": -7.529369582841916,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_11",
@@ -221,7 +221,7 @@
       "is_open": true,
       "latitude": 33.615338,
       "longitude": -7.5032413,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_12",
@@ -241,7 +241,7 @@
       "is_open": true,
       "latitude": 33.5103443,
       "longitude": -7.6905007,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_13",
@@ -261,7 +261,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_14",
@@ -281,7 +281,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_15",
@@ -301,7 +301,7 @@
       "is_open": true,
       "latitude": 33.5849946,
       "longitude": -7.6083196,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_16",
@@ -321,7 +321,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_17",
@@ -341,7 +341,7 @@
       "is_open": true,
       "latitude": 33.563147,
       "longitude": -7.681664,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_18",
@@ -361,7 +361,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_19",
@@ -381,7 +381,7 @@
       "is_open": true,
       "latitude": 33.5937498,
       "longitude": -7.6080863,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_20",
@@ -401,7 +401,7 @@
       "is_open": true,
       "latitude": 33.5922334,
       "longitude": -7.6260396,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_21",
@@ -421,7 +421,7 @@
       "is_open": true,
       "latitude": 33.5374409,
       "longitude": -7.6792274,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_22",
@@ -441,7 +441,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_23",
@@ -461,7 +461,7 @@
       "is_open": true,
       "latitude": 33.537911,
       "longitude": -7.651532,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_24",
@@ -481,7 +481,7 @@
       "is_open": true,
       "latitude": 33.5682024,
       "longitude": -7.6097563,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_25",
@@ -501,7 +501,7 @@
       "is_open": true,
       "latitude": 33.599022,
       "longitude": -7.5707374,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_26",
@@ -521,7 +521,7 @@
       "is_open": true,
       "latitude": 33.563447,
       "longitude": -7.635402,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_27",
@@ -541,7 +541,7 @@
       "is_open": true,
       "latitude": 33.50781043012272,
       "longitude": -7.641775786224358,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_28",
@@ -561,7 +561,7 @@
       "is_open": true,
       "latitude": 33.6021541,
       "longitude": -7.5240977,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_29",
@@ -581,7 +581,7 @@
       "is_open": true,
       "latitude": 33.5230883,
       "longitude": -7.6574315,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_30",
@@ -601,7 +601,7 @@
       "is_open": true,
       "latitude": 33.55074270332535,
       "longitude": -7.6793347222806,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_31",
@@ -621,7 +621,7 @@
       "is_open": true,
       "latitude": 33.5770025,
       "longitude": -7.6536336,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_32",
@@ -641,7 +641,7 @@
       "is_open": true,
       "latitude": 33.58443933822071,
       "longitude": -7.5624546312828,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_33",
@@ -661,7 +661,7 @@
       "is_open": true,
       "latitude": 33.5999063,
       "longitude": -7.5133776,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_34",
@@ -681,7 +681,7 @@
       "is_open": true,
       "latitude": 33.5849946,
       "longitude": -7.6083196,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_35",
@@ -701,7 +701,7 @@
       "is_open": true,
       "latitude": 33.550064,
       "longitude": -7.6210556,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_36",
@@ -721,7 +721,7 @@
       "is_open": true,
       "latitude": 33.52768841600548,
       "longitude": -7.613311369182247,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_37",
@@ -741,7 +741,7 @@
       "is_open": true,
       "latitude": 33.54931743758089,
       "longitude": -7.599667662603478,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_38",
@@ -761,7 +761,7 @@
       "is_open": true,
       "latitude": 33.55276064129984,
       "longitude": -7.594411409326299,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_39",
@@ -781,7 +781,7 @@
       "is_open": true,
       "latitude": 33.6177938,
       "longitude": -7.5463805,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_40",
@@ -801,7 +801,7 @@
       "is_open": true,
       "latitude": 33.5981895,
       "longitude": -7.6476276,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_41",
@@ -821,7 +821,7 @@
       "is_open": true,
       "latitude": 33.5647089746036,
       "longitude": -7.58220504843579,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_42",
@@ -841,7 +841,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_43",
@@ -861,7 +861,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_44",
@@ -881,7 +881,7 @@
       "is_open": true,
       "latitude": 33.5783726,
       "longitude": -7.5020808,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_45",
@@ -901,7 +901,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_46",
@@ -921,7 +921,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_47",
@@ -941,7 +941,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_48",
@@ -961,7 +961,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_49",
@@ -981,7 +981,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_50",
@@ -1001,7 +1001,7 @@
       "is_open": true,
       "latitude": 33.59481,
       "longitude": -7.575583,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_51",
@@ -1021,7 +1021,7 @@
       "is_open": true,
       "latitude": 33.5718571,
       "longitude": -7.5983953,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_52",
@@ -1041,7 +1041,7 @@
       "is_open": true,
       "latitude": 33.59254884410942,
       "longitude": -7.564246614456309,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_53",
@@ -1061,7 +1061,7 @@
       "is_open": true,
       "latitude": 33.57393,
       "longitude": -7.5745812,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_54",
@@ -1081,7 +1081,7 @@
       "is_open": true,
       "latitude": 33.576735,
       "longitude": -7.585575,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_55",
@@ -1101,7 +1101,7 @@
       "is_open": true,
       "latitude": 33.5507875,
       "longitude": -7.702217,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_56",
@@ -1121,7 +1121,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_57",
@@ -1141,7 +1141,7 @@
       "is_open": true,
       "latitude": 33.58854023427599,
       "longitude": -7.546201954858811,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_58",
@@ -1161,7 +1161,7 @@
       "is_open": true,
       "latitude": 33.58087277584938,
       "longitude": -7.569089058898921,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_59",
@@ -1181,7 +1181,7 @@
       "is_open": true,
       "latitude": 33.5983364,
       "longitude": -7.4835134,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_60",
@@ -1201,7 +1201,7 @@
       "is_open": true,
       "latitude": 33.5346107,
       "longitude": -7.64023,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_61",
@@ -1221,7 +1221,7 @@
       "is_open": true,
       "latitude": 33.5281998,
       "longitude": -7.6087211,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_62",
@@ -1241,7 +1241,7 @@
       "is_open": true,
       "latitude": 33.55238514057125,
       "longitude": -7.60748878301162,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_63",
@@ -1261,7 +1261,7 @@
       "is_open": true,
       "latitude": 33.5746943,
       "longitude": -7.708619,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_64",
@@ -1281,11 +1281,11 @@
       "is_open": true,
       "latitude": 33.56077702489595,
       "longitude": -7.594756990523901,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_65",
-      "name": "El Firdaous",
+      "name": "EL FIRDAOUS",
       "name_ar": "EL FIRDAOUS",
       "address": "90/92, RUE 14 JAMILA 7 - CITE DJEMAA",
       "address_ar": "90/92, RUE 14 JAMILA 7 - CITE DJEMAA",
@@ -1301,13 +1301,13 @@
       "is_open": true,
       "latitude": 33.54169880352732,
       "longitude": -7.568687234589035,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_66",
       "name": "Pharmacie Ibn Tachfine",
       "name_ar": "IBN TACHFINE",
-      "address": "278, boulevard Ibn Tachfine",
+      "address": "278 bd Ibn Tachfine Ain Borja Casablanca",
       "address_ar": "276, BOULEVARD IBN TACHFINE",
       "phone": "+212522620650",
       "city": "Casablanca",
@@ -1321,13 +1321,13 @@
       "is_open": true,
       "latitude": 33.5851182,
       "longitude": -7.574511,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "casablanca_67",
       "name": "Pharmacie Prefecture Bernoussi",
       "name_ar": "PREFECTURE BERNOUSSI",
-      "address": "BLOC 20 N23 - DERB MAAGUIZ - SIDI BERNOUSSI",
+      "address": "cité Sidi Bernoussi derb Maaguiz bloc 20 n°23 Sidi Bernoussi Casablanca",
       "address_ar": "BLOC 20 N° 23 - DERB MAAGUIZ - SIDI BERNOUSSI (HAMMAM KBIBAT)",
       "phone": "+212522730555",
       "city": "Casablanca",
@@ -1341,7 +1341,7 @@
       "is_open": true,
       "latitude": 33.6111703404539,
       "longitude": -7.508824788138972,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_1",
@@ -1361,7 +1361,7 @@
       "is_open": true,
       "latitude": 34.00217568179568,
       "longitude": -6.869126763450672,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_2",
@@ -1381,7 +1381,7 @@
       "is_open": true,
       "latitude": 34.01763926090896,
       "longitude": -6.852061959854772,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_3",
@@ -1401,7 +1401,7 @@
       "is_open": true,
       "latitude": 33.94805352862548,
       "longitude": -6.860933395698829,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_4",
@@ -1421,7 +1421,7 @@
       "is_open": true,
       "latitude": 33.991401,
       "longitude": -6.848941,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_5",
@@ -1441,7 +1441,7 @@
       "is_open": true,
       "latitude": 33.97948503541041,
       "longitude": -6.895584635581972,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_6",
@@ -1461,7 +1461,7 @@
       "is_open": true,
       "latitude": 34.01746084902908,
       "longitude": -6.834875963372844,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_7",
@@ -1481,7 +1481,7 @@
       "is_open": true,
       "latitude": 33.9933496,
       "longitude": -6.8665858,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_8",
@@ -1501,7 +1501,7 @@
       "is_open": true,
       "latitude": 33.99533636927327,
       "longitude": -6.820037431418899,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_9",
@@ -1521,7 +1521,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_10",
@@ -1541,7 +1541,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_11",
@@ -1561,7 +1561,7 @@
       "is_open": true,
       "latitude": 33.98376041593203,
       "longitude": -6.810222027262265,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_12",
@@ -1581,7 +1581,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_13",
@@ -1601,7 +1601,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_14",
@@ -1621,7 +1621,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_15",
@@ -1641,7 +1641,7 @@
       "is_open": true,
       "latitude": 33.97811163414768,
       "longitude": -6.885299338195591,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_16",
@@ -1661,7 +1661,7 @@
       "is_open": true,
       "latitude": 34.0286472,
       "longitude": -6.8387956,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_17",
@@ -1681,13 +1681,13 @@
       "is_open": true,
       "latitude": 33.9715904,
       "longitude": -6.8498129,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_18",
-      "name": "Souika",
+      "name": "SOUIKA",
       "name_ar": "SOUIKA",
-      "address": "N 172 Kissariat Frej Rue Souika",
+      "address": "172 , Rue souika magasin N°5 média RABAT",
       "address_ar": "172 , Rue souika magasin N°5 média RABAT",
       "phone": "+212537703036",
       "city": "Rabat",
@@ -1701,7 +1701,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "rabat_19",
@@ -1721,7 +1721,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_1",
@@ -1741,7 +1741,7 @@
       "is_open": true,
       "latitude": 31.62291369420276,
       "longitude": -8.015868811939242,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_2",
@@ -1761,7 +1761,7 @@
       "is_open": true,
       "latitude": 31.6363423,
       "longitude": -8.0724638,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_3",
@@ -1781,7 +1781,7 @@
       "is_open": true,
       "latitude": 31.689726,
       "longitude": -8.071031,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_4",
@@ -1801,7 +1801,7 @@
       "is_open": true,
       "latitude": 31.616689,
       "longitude": -8.054193,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_5",
@@ -1821,7 +1821,7 @@
       "is_open": true,
       "latitude": 31.65946143216305,
       "longitude": -7.98863869831405,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_6",
@@ -1841,7 +1841,7 @@
       "is_open": true,
       "latitude": 31.632695,
       "longitude": -8.01275,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_7",
@@ -1861,7 +1861,7 @@
       "is_open": true,
       "latitude": 31.648676,
       "longitude": -7.979877,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_8",
@@ -1881,7 +1881,7 @@
       "is_open": true,
       "latitude": 31.613339,
       "longitude": -7.958693,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_9",
@@ -1901,7 +1901,7 @@
       "is_open": true,
       "latitude": 31.6597699,
       "longitude": -8.0541185,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_10",
@@ -1921,7 +1921,7 @@
       "is_open": true,
       "latitude": 31.655927,
       "longitude": -8.006988,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_11",
@@ -1941,7 +1941,7 @@
       "is_open": true,
       "latitude": 31.592412,
       "longitude": -8.021976,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_12",
@@ -1961,7 +1961,7 @@
       "is_open": true,
       "latitude": 31.622314,
       "longitude": -7.986585,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_13",
@@ -1981,7 +1981,7 @@
       "is_open": true,
       "latitude": 31.625207,
       "longitude": -8.012639,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_14",
@@ -1999,9 +1999,9 @@
       "duty_hours_fr": "20:00 - 08:00 (Garde de Nuit)",
       "duty_hours_ar": "20:00 - 08:00 (حراسة ليلية)",
       "is_open": true,
-      "latitude": null,
-      "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "latitude": 31.62942359120848,
+      "longitude": -7.958869379005162,
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_15",
@@ -2009,7 +2009,7 @@
       "name_ar": "Pharmacie PLAZA",
       "address": "Av. A.Khattabi, à 300m de Marjane Rte Casa vers Mac Do à côté de Mme. Plaza et derrière Maison SEAT Daoudiate , Marrakech DAOUDIAT",
       "address_ar": "Av. A.Khattabi, à 300m de Marjane Rte Casa vers Mac Do à côté de Mme. Plaza et derrière Maison SEAT Daoudiate , Marrakech DAOUDIAT",
-      "phone": "+212525349012",
+      "phone": "+212524307376",
       "city": "Marrakech",
       "city_ar": "",
       "duty_type": "night",
@@ -2021,7 +2021,7 @@
       "is_open": true,
       "latitude": 31.663813,
       "longitude": -8.015311,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_16",
@@ -2041,7 +2041,7 @@
       "is_open": true,
       "latitude": 31.6544539,
       "longitude": -8.0228513,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_17",
@@ -2061,7 +2061,7 @@
       "is_open": true,
       "latitude": 31.6359784,
       "longitude": -8.0757186,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_18",
@@ -2081,7 +2081,7 @@
       "is_open": true,
       "latitude": 31.6676332,
       "longitude": -8.0026519,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_19",
@@ -2101,7 +2101,7 @@
       "is_open": true,
       "latitude": 31.628224,
       "longitude": -7.978719,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_20",
@@ -2121,130 +2121,10 @@
       "is_open": true,
       "latitude": 31.68166338033668,
       "longitude": -7.98393443140793,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "marrakech_21",
-      "name": "Al Amana",
-      "name_ar": "Pharmacie AL AMANA",
-      "address": "rte Ait Ourir, douar ouled El Garne Num78",
-      "address_ar": "78, Douar Ouled El Garne Rte Ait Ourir Marrakech, Marrakech NAKHIL SUD",
-      "phone": "+212653214949",
-      "city": "Marrakech",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 22:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 22:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 31.6343658,
-      "longitude": -7.9205577,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "marrakech_22",
-      "name": "Carrefour Almazar",
-      "name_ar": "Carrefour Almazar",
-      "address": "rte d’ Ourika, c. com. Almazar, zone Touristique",
-      "address_ar": "rte d’ Ourika, c. com. Almazar, zone Touristique",
-      "phone": "+212625545253",
-      "city": "Marrakech",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 22:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 22:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 31.593041,
-      "longitude": -7.985733,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "marrakech_23",
-      "name": "palmeraie el bahja",
-      "name_ar": "Pharmacie PALMERAIE ELBAHJA",
-      "address": "N, porte 10, 1 Passage palmeraie",
-      "address_ar": "Circuit de la Palmeraie I, complexe Benderqaoui, porte 10 magasin 1 à côté de Mon quotidien Palmeraie, Marrakech AÏN ITTI",
-      "phone": "+212524330009",
-      "city": "Marrakech",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 22:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 22:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 31.68166338033668,
-      "longitude": -7.98393443140793,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "marrakech_24",
-      "name": "Wilayat Al Amn",
-      "name_ar": "Wilayat Al Amn",
-      "address": "N 4 et 5, Complexe commercial Saqar à côté de la Préfecture de Police",
-      "address_ar": "N 4 et 5, Complexe commercial Saqar à côté de la Préfecture de Police",
-      "phone": "+212524300305",
-      "city": "Marrakech",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 22:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 22:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 31.64779635706788,
-      "longitude": -7.987543541416802,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "marrakech_25",
-      "name": "Pharmacie Khninich",
-      "name_ar": "Pharmacie Khninich",
-      "address": "Magasin 1 immeuble 6 Derraz, Marrakech 40160",
-      "address_ar": "Magasin 1 immeuble 6 Derraz, Marrakech 40160",
-      "phone": "+212524379837",
-      "city": "Marrakech",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "08:00 - 22:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "08:00 - 22:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 31.5690692,
-      "longitude": -8.0574025,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "marrakech_26",
-      "name": "Pharmacie Sidi Ayoub",
-      "name_ar": "Pharmacie Sidi Ayoub",
-      "address": "315 Bis, Sidi Ayoub Toualat Hilana près de hamam Fhal S'mar Marrakech",
-      "address_ar": "315 Bis, Sidi Ayoub Toualat Hilana près de hamam Fhal S'mar Marrakech",
-      "phone": "+212524389956",
-      "city": "Marrakech",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "08:00 - 22:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "08:00 - 22:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 31.633333,
-      "longitude": -8.0,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "marrakech_27",
       "name": "Pharmacie AL AMANA",
       "name_ar": "Pharmacie AL AMANA",
       "address": "78, Douar Ouled El Garne Rte Ait Ourir Marrakech, Marrakech NAKHIL SUD",
@@ -2261,10 +2141,10 @@
       "is_open": true,
       "latitude": 31.6343658,
       "longitude": -7.9205577,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_28",
+      "id": "marrakech_22",
       "name": "Pharmacie AL HAMD",
       "name_ar": "Pharmacie AL HAMD",
       "address": "251, Lot. Zerktouni Bouakkaz devant nouvelle entrée de l’Aéroport «Rond Point» à côté de Hamam Ali Ben Fellah, Marrakech LAMHAMID",
@@ -2281,10 +2161,10 @@
       "is_open": true,
       "latitude": 31.594738,
       "longitude": -8.026473,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_29",
+      "id": "marrakech_23",
       "name": "Pharmacie AL MAHATTA",
       "name_ar": "Pharmacie AL MAHATTA",
       "address": "9, Av. My Abdellah Bab Doukkla à côté de Aswak Salam Bab Doukkala, Marrakech GRAND GUELIZ",
@@ -2301,10 +2181,10 @@
       "is_open": true,
       "latitude": 31.636221,
       "longitude": -8.000871,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_30",
+      "id": "marrakech_24",
       "name": "Pharmacie ASSIF",
       "name_ar": "Pharmacie ASSIF",
       "address": "219, Bd. Allal El Fassi Unité IV Daoudiat, Marrakech DAOUDIAT",
@@ -2321,10 +2201,10 @@
       "is_open": true,
       "latitude": 31.655456,
       "longitude": -8.003291,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_31",
+      "id": "marrakech_25",
       "name": "Pharmacie BADIR",
       "name_ar": "Pharmacie BADIR",
       "address": "8, Op. Bab ftouh, autoroute Agadir, près Souk Laouad, avant Hamam Al Aaz et Bayti Sakane, Marrakech SIDI GHANEM AZZOUZIA",
@@ -2341,15 +2221,15 @@
       "is_open": true,
       "latitude": 31.683189,
       "longitude": -8.066528,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_32",
+      "id": "marrakech_26",
       "name": "Pharmacie CARREFOUR",
       "name_ar": "Pharmacie CARREFOUR",
       "address": "Centre Commercial Al Mazar, route d'Ourika zone touristique Agdal, Marrakech MEDINA",
       "address_ar": "Centre Commercial Al Mazar, route d'Ourika zone touristique Agdal, Marrakech MEDINA",
-      "phone": "+212625545253",
+      "phone": "+212524018222",
       "city": "Marrakech",
       "city_ar": "",
       "duty_type": "weekend_day",
@@ -2361,10 +2241,10 @@
       "is_open": true,
       "latitude": 31.593041,
       "longitude": -7.985733,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_33",
+      "id": "marrakech_27",
       "name": "Pharmacie DU GOLF",
       "name_ar": "Pharmacie DU GOLF",
       "address": "10/11, Souk R’bii Bab Aghmat SYBA, Marrakech SIDI YOUSSEF",
@@ -2381,10 +2261,10 @@
       "is_open": true,
       "latitude": 31.62296,
       "longitude": -7.971533,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_34",
+      "id": "marrakech_28",
       "name": "Pharmacie IBN AL AOUAM",
       "name_ar": "Pharmacie IBN AL AOUAM",
       "address": "Imm. Al Habouss Massira 1 en face Café Salon 33, Marrakech HAY HASSANI",
@@ -2401,10 +2281,10 @@
       "is_open": true,
       "latitude": 31.628425,
       "longitude": -8.058914,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_35",
+      "id": "marrakech_29",
       "name": "Pharmacie KENZA",
       "name_ar": "Pharmacie KENZA",
       "address": "299, Massira 3 Lettre C, près du Collège Moulay R'chid et de BIM, Marrakech HAY HASSANI",
@@ -2421,10 +2301,10 @@
       "is_open": true,
       "latitude": 31.640366,
       "longitude": -8.065744,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_36",
+      "id": "marrakech_30",
       "name": "Pharmacie KHALID BEN WALID",
       "name_ar": "Pharmacie KHALID BEN WALID",
       "address": "12, Unité 5 à côté du Stade Daoudiate, Marrakech DAOUDIAT",
@@ -2441,10 +2321,10 @@
       "is_open": true,
       "latitude": 31.654022,
       "longitude": -7.998761,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_37",
+      "id": "marrakech_31",
       "name": "Pharmacie L'INSTITUT FRANÇAIS",
       "name_ar": "Pharmacie L'INSTITUT FRANÇAIS",
       "address": "Qt. El Ghoul devant le Médina Loft and SPA Hôtel et derrière l'Institut Français de Marrakech et à 500m de la Clinique Les Narcisses, Marrakech GRAND GUELIZ",
@@ -2461,10 +2341,10 @@
       "is_open": true,
       "latitude": 31.642934,
       "longitude": -8.0232336,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_38",
+      "id": "marrakech_32",
       "name": "Pharmacie LAÂRIF",
       "name_ar": "Pharmacie LAÂRIF",
       "address": "328, Lot. Maâtallah, en face Mosquée Amate Allah (nouvelle mosquée de la princesse), Marrakech LAMHAMID",
@@ -2481,10 +2361,10 @@
       "is_open": true,
       "latitude": 31.596632,
       "longitude": -8.052836,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_39",
+      "id": "marrakech_33",
       "name": "Pharmacie LES ORANGERS",
       "name_ar": "Pharmacie LES ORANGERS",
       "address": "143, Lot. Lalla Hiya Targa, près de la Clinique Errahma et Délice Targa (Boucherie Ferkous), Marrakech TARGA",
@@ -2501,10 +2381,10 @@
       "is_open": true,
       "latitude": 31.651915,
       "longitude": -8.047667,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_40",
+      "id": "marrakech_34",
       "name": "Pharmacie LOUGHRIBI",
       "name_ar": "Pharmacie LOUGHRIBI",
       "address": "244, Dar Tounsi en face de Metro Arrondissement Ennakhil, Marrakech AÏN ITTI",
@@ -2521,10 +2401,10 @@
       "is_open": true,
       "latitude": 31.64827,
       "longitude": -7.944404,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_41",
+      "id": "marrakech_35",
       "name": "Pharmacie MIMA",
       "name_ar": "Pharmacie MIMA",
       "address": "Route de Safi, projet Mima devant le Cimetière Al Rahma, Marrakech GRAND GUELIZ",
@@ -2541,10 +2421,10 @@
       "is_open": true,
       "latitude": 31.66126411195425,
       "longitude": -8.028225748870852,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_42",
+      "id": "marrakech_36",
       "name": "Pharmacie MIZAJ",
       "name_ar": "Pharmacie MIZAJ",
       "address": "Qt. Al Massar à côté de Café l'Axe et Café Mizaj et à côté des Sociétés du Bois, Marrakech SIDI GHANEM AZZOUZIA",
@@ -2561,10 +2441,10 @@
       "is_open": true,
       "latitude": 31.67606824789621,
       "longitude": -8.037288956332029,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_43",
+      "id": "marrakech_37",
       "name": "Pharmacie OSCAR",
       "name_ar": "Pharmacie OSCAR",
       "address": "98, Lot. Azzaytoune Mhamid entre Etablissement Chkili et Mhamid 7 derrière Lot. Nassim, Marrakech LAMHAMID",
@@ -2581,10 +2461,10 @@
       "is_open": true,
       "latitude": 31.584799,
       "longitude": -8.052039,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_44",
+      "id": "marrakech_38",
       "name": "Pharmacie OUMAÏMA",
       "name_ar": "Pharmacie OUMAÏMA",
       "address": "506, Lot. Socoma devant Douar Berrada et Lot. Fondation Hassan II, Marrakech HAY HASSANI",
@@ -2601,10 +2481,10 @@
       "is_open": true,
       "latitude": 31.616059,
       "longitude": -8.065428,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_45",
+      "id": "marrakech_39",
       "name": "Pharmacie RABBAA",
       "name_ar": "Pharmacie RABBAA",
       "address": "Ain Assouna près de Carrefour Market Ain Assouna Lamhamid, Marrakech LAMHAMID",
@@ -2621,10 +2501,10 @@
       "is_open": true,
       "latitude": 31.5837679,
       "longitude": -8.0383588,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_46",
+      "id": "marrakech_40",
       "name": "Pharmacie SALIMA",
       "name_ar": "Pharmacie SALIMA",
       "address": "Imm.125 Magasin n°2 Lot. Al Izdihar Extension à côté de Hammam Al Izdihar 2 et derrière Ecole Nour Al Khalil, Marrakech HAY AL IZDIHAR",
@@ -2641,10 +2521,10 @@
       "is_open": true,
       "latitude": 31.678324,
       "longitude": -8.027543,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "marrakech_47",
+      "id": "marrakech_41",
       "name": "Pharmacie WILAYAT AL AMNE",
       "name_ar": "Pharmacie WILAYAT AL AMNE",
       "address": "N°4 et 5, Complexe commercial Saqar à côté de la Préfecture de Police et du Centre de la Visite Technique , Marrakech DAOUDIAT",
@@ -2661,7 +2541,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "fes_1",
@@ -2681,7 +2561,7 @@
       "is_open": true,
       "latitude": 33.99561170274032,
       "longitude": -4.997651616017007,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "fes_2",
@@ -2701,7 +2581,7 @@
       "is_open": true,
       "latitude": 34.0182617,
       "longitude": -5.0270665,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "fes_3",
@@ -2721,7 +2601,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "fes_4",
@@ -2741,7 +2621,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "fes_5",
@@ -2761,7 +2641,7 @@
       "is_open": true,
       "latitude": 34.02217547175976,
       "longitude": -4.986031643097792,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "fes_6",
@@ -2781,7 +2661,7 @@
       "is_open": true,
       "latitude": 33.99758546909865,
       "longitude": -5.037196151659959,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "fes_7",
@@ -2801,7 +2681,7 @@
       "is_open": true,
       "latitude": 34.03517713027222,
       "longitude": -5.039083844302219,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "fes_8",
@@ -2821,7 +2701,7 @@
       "is_open": true,
       "latitude": 33.96294734959402,
       "longitude": -5.027272028995369,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "fes_9",
@@ -2841,7 +2721,7 @@
       "is_open": true,
       "latitude": 34.0270628,
       "longitude": -5.0098511,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "fes_10",
@@ -2861,7 +2741,7 @@
       "is_open": true,
       "latitude": 34.0400383678303,
       "longitude": -5.028278856387846,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "fes_11",
@@ -2881,7 +2761,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "fes_12",
@@ -2901,7 +2781,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "fes_13",
@@ -2921,7 +2801,7 @@
       "is_open": true,
       "latitude": 34.0668833,
       "longitude": -4.9668447,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "fes_14",
@@ -2941,13 +2821,33 @@
       "is_open": true,
       "latitude": 33.99779311247291,
       "longitude": -4.984783894312059,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "tanger_1",
+      "name": "AL KHAIR",
+      "name_ar": "AL KHAIR",
+      "address": "quartier bouiar rue 7 n 33 bendibane",
+      "address_ar": "quartier bouiar rue 7 n 33 bendibane",
+      "phone": "+212539310656",
+      "city": "Tanger",
+      "city_ar": "",
+      "duty_type": "night",
+      "duty_category": "night",
+      "duty_label_fr": "Garde de Nuit",
+      "duty_label_ar": "حراسة ليلية",
+      "duty_hours_fr": "22:06 - 09:00 (Garde de Nuit)",
+      "duty_hours_ar": "22:06 - 09:00 (حراسة ليلية)",
+      "is_open": true,
+      "latitude": 35.74989747643886,
+      "longitude": -5.820745485338598,
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "tanger_2",
       "name": "Pharmacie Al Boughaz",
       "name_ar": "Pharmacie Al Boughaz",
-      "address": "78, rue du mexique 90000 tanger - maroc",
+      "address": "78 Rue Du Mexique",
       "address_ar": "78, rue du mexique 90000 tanger - maroc",
       "phone": "+212539938017",
       "city": "Tanger",
@@ -2956,18 +2856,18 @@
       "duty_category": "night",
       "duty_label_fr": "Garde de Nuit",
       "duty_label_ar": "حراسة ليلية",
-      "duty_hours_fr": "23:00 - 08:00 (Garde de Nuit)",
-      "duty_hours_ar": "23:00 - 08:00 (حراسة ليلية)",
+      "duty_hours_fr": "22:06 - 09:00 (Garde de Nuit)",
+      "duty_hours_ar": "22:06 - 09:00 (حراسة ليلية)",
       "is_open": true,
       "latitude": 35.779907,
       "longitude": -5.815633,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "tanger_2",
+      "id": "tanger_3",
       "name": "Pharmacie Arrahman",
       "name_ar": "Pharmacie Arrahman",
-      "address": "227, hay boubana rahrah 90000 tanger - maroc",
+      "address": "quartier bawabat azahra2 n 22",
       "address_ar": "227, hay boubana rahrah 90000 tanger - maroc",
       "phone": "+212531026178",
       "city": "Tanger",
@@ -2976,18 +2876,18 @@
       "duty_category": "night",
       "duty_label_fr": "Garde de Nuit",
       "duty_label_ar": "حراسة ليلية",
-      "duty_hours_fr": "23:00 - 08:00 (Garde de Nuit)",
-      "duty_hours_ar": "23:00 - 08:00 (حراسة ليلية)",
+      "duty_hours_fr": "22:06 - 09:00 (Garde de Nuit)",
+      "duty_hours_ar": "22:06 - 09:00 (حراسة ليلية)",
       "is_open": true,
       "latitude": 35.7594651,
       "longitude": -5.8339543,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "tanger_3",
+      "id": "tanger_4",
       "name": "Pharmacie Assalam",
       "name_ar": "Pharmacie Assalam",
-      "address": "Tanger",
+      "address": "jirari 2 rue 48 n 3 al aouama",
       "address_ar": "Tanger",
       "phone": "+212539360600",
       "city": "Tanger",
@@ -2996,18 +2896,18 @@
       "duty_category": "night",
       "duty_label_fr": "Garde de Nuit",
       "duty_label_ar": "حراسة ليلية",
-      "duty_hours_fr": "23:00 - 08:00 (Garde de Nuit)",
-      "duty_hours_ar": "23:00 - 08:00 (حراسة ليلية)",
+      "duty_hours_fr": "22:06 - 09:00 (Garde de Nuit)",
+      "duty_hours_ar": "22:06 - 09:00 (حراسة ليلية)",
       "is_open": true,
       "latitude": 35.7517533,
       "longitude": -5.8116138,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "tanger_4",
+      "id": "tanger_5",
       "name": "Pharmacie Banafsaj",
       "name_ar": "Pharmacie Banafsaj",
-      "address": "rue banafsaj, dradeb 90000 tanger - maroc",
+      "address": "Rocade Dradeb",
       "address_ar": "rue banafsaj, dradeb 90000 tanger - maroc",
       "phone": "+212539330072",
       "city": "Tanger",
@@ -3016,18 +2916,18 @@
       "duty_category": "night",
       "duty_label_fr": "Garde de Nuit",
       "duty_label_ar": "حراسة ليلية",
-      "duty_hours_fr": "23:00 - 08:00 (Garde de Nuit)",
-      "duty_hours_ar": "23:00 - 08:00 (حراسة ليلية)",
+      "duty_hours_fr": "22:06 - 09:00 (Garde de Nuit)",
+      "duty_hours_ar": "22:06 - 09:00 (حراسة ليلية)",
       "is_open": true,
       "latitude": 35.7874733,
       "longitude": -5.8353032,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "tanger_5",
+      "id": "tanger_6",
       "name": "Pharmacie Branes 2",
       "name_ar": "Pharmacie Branes 2",
-      "address": "avenue, ibn abi zare, branes ii 90000 tanger - maroc",
+      "address": "Bd Ibn Abi Zaraa Branes II",
       "address_ar": "avenue, ibn abi zare, branes ii 90000 tanger - maroc",
       "phone": "+212539316344",
       "city": "Tanger",
@@ -3036,15 +2936,55 @@
       "duty_category": "night",
       "duty_label_fr": "Garde de Nuit",
       "duty_label_ar": "حراسة ليلية",
-      "duty_hours_fr": "23:00 - 08:00 (Garde de Nuit)",
-      "duty_hours_ar": "23:00 - 08:00 (حراسة ليلية)",
+      "duty_hours_fr": "22:06 - 09:00 (Garde de Nuit)",
+      "duty_hours_ar": "22:06 - 09:00 (حراسة ليلية)",
       "is_open": true,
       "latitude": 35.761445,
       "longitude": -5.8360671,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "tanger_6",
+      "id": "tanger_7",
+      "name": "Pharmacie Passadena",
+      "name_ar": "Pharmacie Passadena",
+      "address": "Rte De Tetouan Résid. Passadena",
+      "address_ar": "route de tétouan,résidence passadena 90000 tanger - maroc",
+      "phone": "+212539362525",
+      "city": "Tanger",
+      "city_ar": "",
+      "duty_type": "night",
+      "duty_category": "night",
+      "duty_label_fr": "Garde de Nuit",
+      "duty_label_ar": "حراسة ليلية",
+      "duty_hours_fr": "22:06 - 09:00 (Garde de Nuit)",
+      "duty_hours_ar": "22:06 - 09:00 (حراسة ليلية)",
+      "is_open": true,
+      "latitude": 35.7661763,
+      "longitude": -5.7994023,
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "tanger_8",
+      "name": "Pharmacie Sekka Aouama",
+      "name_ar": "Pharmacie Sekka Aouama",
+      "address": "Quartier de Sekka, Mrabet Charkia, Aouama",
+      "address_ar": "quartier de sekka, mrabet charkia, aouama 90080 tanger - maroc",
+      "phone": "+212620283590",
+      "city": "Tanger",
+      "city_ar": "",
+      "duty_type": "night",
+      "duty_category": "night",
+      "duty_label_fr": "Garde de Nuit",
+      "duty_label_ar": "حراسة ليلية",
+      "duty_hours_fr": "22:06 - 09:00 (Garde de Nuit)",
+      "duty_hours_ar": "22:06 - 09:00 (حراسة ليلية)",
+      "is_open": true,
+      "latitude": 35.78624,
+      "longitude": -5.81006,
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "tanger_9",
       "name": "Pharmacie Meftah El Khair",
       "name_ar": "Pharmacie Meftah El Khair",
       "address": "lotissement ratma, tanja balia , près du complexe rico costa 90000 tanger - maroc",
@@ -3061,113 +3001,13 @@
       "is_open": true,
       "latitude": 35.7678565,
       "longitude": -5.7733521,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "tanger_7",
-      "name": "Pharmacie Passadena",
-      "name_ar": "Pharmacie Passadena",
-      "address": "route de tétouan,résidence passadena 90000 tanger - maroc",
-      "address_ar": "route de tétouan,résidence passadena 90000 tanger - maroc",
-      "phone": "+212539362525",
-      "city": "Tanger",
-      "city_ar": "",
-      "duty_type": "night",
-      "duty_category": "night",
-      "duty_label_fr": "Garde de Nuit",
-      "duty_label_ar": "حراسة ليلية",
-      "duty_hours_fr": "23:00 - 08:00 (Garde de Nuit)",
-      "duty_hours_ar": "23:00 - 08:00 (حراسة ليلية)",
-      "is_open": true,
-      "latitude": 35.7661763,
-      "longitude": -5.7994023,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "tanger_8",
-      "name": "Pharmacie Sekka Aouama",
-      "name_ar": "Pharmacie Sekka Aouama",
-      "address": "quartier de sekka, mrabet charkia, aouama 90080 tanger - maroc",
-      "address_ar": "quartier de sekka, mrabet charkia, aouama 90080 tanger - maroc",
-      "phone": "+212620283590",
-      "city": "Tanger",
-      "city_ar": "",
-      "duty_type": "night",
-      "duty_category": "night",
-      "duty_label_fr": "Garde de Nuit",
-      "duty_label_ar": "حراسة ليلية",
-      "duty_hours_fr": "23:00 - 08:00 (Garde de Nuit)",
-      "duty_hours_ar": "23:00 - 08:00 (حراسة ليلية)",
-      "is_open": true,
-      "latitude": 35.78624,
-      "longitude": -5.81006,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "tanger_9",
-      "name": "CHEJIRAT",
-      "name_ar": "CHEJIRAT",
-      "address": "Tanja Balia. Haoumat Eloued",
-      "address_ar": "Tanja Balia. Haoumat Eloued",
-      "phone": "+212663145178",
-      "city": "Tanger",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 19:30 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 19:30 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 35.76692322828961,
-      "longitude": -5.748750105430595,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "tanger_10",
-      "name": "KHANDAQ EL WARD",
-      "name_ar": "Pharmacie Khandaq El Ward",
-      "address": "KHNDAK EL WARD AOUAMA",
-      "address_ar": "Khandaq El Ward Tanger - Maroc",
-      "phone": "+212531079350",
-      "city": "Tanger",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 19:30 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 19:30 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 35.78032677681397,
-      "longitude": -5.805823519752433,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "tanger_11",
-      "name": "L′amitie",
-      "name_ar": "Pharmacie L'amitie",
-      "address": "14 rue Rabat complexe 1 Al Irfane 3",
-      "address_ar": "14, rue rabat, complexe 1, al irfane 3 90100 tanger - maroc",
-      "phone": "+212622271478",
-      "city": "Tanger",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 19:30 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 19:30 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 35.7594651,
-      "longitude": -5.8339543,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "tanger_12",
       "name": "Pharmacie Al Assil",
       "name_ar": "Pharmacie Al Assil",
-      "address": "Route de Tétouan, Lot. Al Assil, Résidence Assil.",
+      "address": "route de tétouan, lot. al assil rés, assil 90000 tanger - maroc",
       "address_ar": "Route de Tétouan, Lot. Al Assil, Résidence Assil.",
       "phone": "+212539350120",
       "city": "Tanger",
@@ -3176,38 +3016,18 @@
       "duty_category": "weekend",
       "duty_label_fr": "Garde Jour / Weekend",
       "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 19:30 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 19:30 (حراسة نهارية / نهاية الأسبوع)",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
       "is_open": true,
       "latitude": 35.73144759676683,
       "longitude": -5.766327984672106,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "tanger_13",
-      "name": "Pharmacie Annajat",
-      "name_ar": "Pharmacie Annajat",
-      "address": "Avenue Moulay Rachid",
-      "address_ar": "114, avenue moulay rachid 90000 tanger - maroc",
-      "phone": "+212539313966",
-      "city": "Tanger",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 19:30 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 19:30 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 35.7699926,
-      "longitude": -5.8318844,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "tanger_14",
+      "id": "tanger_11",
       "name": "Pharmacie Annasr",
       "name_ar": "Pharmacie Annasr",
-      "address": "HAY annasr n 212 bendibane",
+      "address": "212, hay annasr, bendibane 90000 tanger - maroc",
       "address_ar": "HAY annasr n 212 bendibane",
       "phone": "+212539310864",
       "city": "Tanger",
@@ -3216,18 +3036,18 @@
       "duty_category": "weekend",
       "duty_label_fr": "Garde Jour / Weekend",
       "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 19:30 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 19:30 (حراسة نهارية / نهاية الأسبوع)",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
       "is_open": true,
       "latitude": 35.7504167,
       "longitude": -5.829497,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "tanger_15",
+      "id": "tanger_12",
       "name": "Pharmacie Assafwa",
       "name_ar": "Pharmacie Assafwa",
-      "address": "nouvelle route Rahrah. Face Complexe Kawacim,",
+      "address": "route rahrah 90000 tanger - maroc",
       "address_ar": "nouvelle route Rahrah. Face Complexe Kawacim,",
       "phone": "+212539312918",
       "city": "Tanger",
@@ -3236,18 +3056,18 @@
       "duty_category": "weekend",
       "duty_label_fr": "Garde Jour / Weekend",
       "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 19:30 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 19:30 (حراسة نهارية / نهاية الأسبوع)",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
       "is_open": true,
       "latitude": 35.7339402,
       "longitude": -5.8764893,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "tanger_16",
+      "id": "tanger_13",
       "name": "Pharmacie Bni Touzine",
       "name_ar": "Pharmacie Bni Touzine",
-      "address": "Quartier Bni Touzine Bd Des FAR",
+      "address": "route de rabat 90090 tanger - maroc",
       "address_ar": "Quartier Bni Touzine Bd Des FAR",
       "phone": "+212539307066",
       "city": "Tanger",
@@ -3256,18 +3076,18 @@
       "duty_category": "weekend",
       "duty_label_fr": "Garde Jour / Weekend",
       "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 19:30 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 19:30 (حراسة نهارية / نهاية الأسبوع)",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
       "is_open": true,
       "latitude": 35.7360394,
       "longitude": -5.8436276,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "tanger_17",
+      "id": "tanger_14",
       "name": "Pharmacie Chairi",
       "name_ar": "Pharmacie Chairi",
-      "address": "Hay Mrabet 3 - Aouama",
+      "address": "3 Hay Mrabet El Aouama Tanger - Maroc",
       "address_ar": "Hay Mrabet 3 - Aouama",
       "phone": "+212694286535",
       "city": "Tanger",
@@ -3276,75 +3096,15 @@
       "duty_category": "weekend",
       "duty_label_fr": "Garde Jour / Weekend",
       "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 19:30 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 19:30 (حراسة نهارية / نهاية الأسبوع)",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
       "is_open": true,
       "latitude": 35.7626309,
       "longitude": -5.8448449,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "tanger_18",
-      "name": "Pharmacie Galerie Andalucia",
-      "name_ar": "Pharmacie Galerie Andalucia",
-      "address": "19 rte Cap Spartel Boubana",
-      "address_ar": "19 rte Cap Spartel Boubana",
-      "phone": "+212539372139",
-      "city": "Tanger",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 19:30 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 19:30 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 35.7788145,
-      "longitude": -5.8475187,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "tanger_19",
-      "name": "Pharmacie Ifriquia",
-      "name_ar": "Pharmacie Ifriquia",
-      "address": "44 av mly ali cherif béni makkada",
-      "address_ar": "44 av mly ali cherif béni makkada",
-      "phone": "+212539953197",
-      "city": "Tanger",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 19:30 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 19:30 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 35.75260034508335,
-      "longitude": -5.806881914296618,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "tanger_20",
-      "name": "Pharmacie Soleil",
-      "name_ar": "Pharmacie Soleil",
-      "address": "111 avenue prince héritier",
-      "address_ar": "111 avenue prince héritier",
-      "phone": "+212539945305",
-      "city": "Tanger",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 19:30 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 19:30 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 35.77470518845738,
-      "longitude": -5.810212899591029,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "tanger_21",
+      "id": "tanger_15",
       "name": "Pharmacie Chejirate",
       "name_ar": "Pharmacie Chejirate",
       "address": "hay Mghogha - Autre ville AAzib Abakkin Tanger",
@@ -3361,10 +3121,50 @@
       "is_open": true,
       "latitude": 35.765520068918,
       "longitude": -5.749078182213156,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "tanger_22",
+      "id": "tanger_16",
+      "name": "Pharmacie Galerie Andalucia",
+      "name_ar": "Pharmacie Galerie Andalucia",
+      "address": "galerie andalucia, nr.19, boubana 90000 tanger - maroc",
+      "address_ar": "19 rte Cap Spartel Boubana",
+      "phone": "+212539372139",
+      "city": "Tanger",
+      "city_ar": "",
+      "duty_type": "weekend_day",
+      "duty_category": "weekend",
+      "duty_label_fr": "Garde Jour / Weekend",
+      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "is_open": true,
+      "latitude": 35.7788145,
+      "longitude": -5.8475187,
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "tanger_17",
+      "name": "Pharmacie Ifriquia",
+      "name_ar": "Pharmacie Ifriquia",
+      "address": "44, avenue mly. ali chérif, béni makada 90000 tanger - maroc",
+      "address_ar": "44 av mly ali cherif béni makkada",
+      "phone": "+212539953197",
+      "city": "Tanger",
+      "city_ar": "",
+      "duty_type": "weekend_day",
+      "duty_category": "weekend",
+      "duty_label_fr": "Garde Jour / Weekend",
+      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "is_open": true,
+      "latitude": 35.75260034508335,
+      "longitude": -5.806881914296618,
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "tanger_18",
       "name": "Pharmacie Khandaq El Ward",
       "name_ar": "Pharmacie Khandaq El Ward",
       "address": "Khandaq El Ward Tanger - Maroc",
@@ -3381,10 +3181,10 @@
       "is_open": true,
       "latitude": 35.78032677681397,
       "longitude": -5.805823519752433,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "tanger_23",
+      "id": "tanger_19",
       "name": "Pharmacie L'amitie",
       "name_ar": "Pharmacie L'amitie",
       "address": "14, rue rabat, complexe 1, al irfane 3 90100 tanger - maroc",
@@ -3401,7 +3201,27 @@
       "is_open": true,
       "latitude": 35.7594651,
       "longitude": -5.8339543,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "tanger_20",
+      "name": "Pharmacie Soleil",
+      "name_ar": "Pharmacie Soleil",
+      "address": "111, avenue prince héritier Tanger",
+      "address_ar": "111 avenue prince héritier",
+      "phone": "+212539945305",
+      "city": "Tanger",
+      "city_ar": "",
+      "duty_type": "weekend_day",
+      "duty_category": "weekend",
+      "duty_label_fr": "Garde Jour / Weekend",
+      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "is_open": true,
+      "latitude": 35.77470518845738,
+      "longitude": -5.810212899591029,
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "agadir_1",
@@ -3421,7 +3241,7 @@
       "is_open": true,
       "latitude": 30.37592076714764,
       "longitude": -9.50819614353635,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "agadir_2",
@@ -3441,7 +3261,7 @@
       "is_open": true,
       "latitude": 30.42728523867642,
       "longitude": -9.592785850468868,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "agadir_3",
@@ -3461,7 +3281,7 @@
       "is_open": true,
       "latitude": 30.39310922460924,
       "longitude": -9.502410171569688,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "agadir_4",
@@ -3481,7 +3301,7 @@
       "is_open": true,
       "latitude": 30.4145492,
       "longitude": -9.5515023,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "agadir_5",
@@ -3501,7 +3321,7 @@
       "is_open": true,
       "latitude": 30.45898,
       "longitude": -9.636615,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "agadir_6",
@@ -3521,7 +3341,7 @@
       "is_open": true,
       "latitude": 30.4275668,
       "longitude": -9.5402567,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "agadir_7",
@@ -3541,7 +3361,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "agadir_8",
@@ -3561,7 +3381,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "agadir_9",
@@ -3581,7 +3401,7 @@
       "is_open": true,
       "latitude": 30.3924219,
       "longitude": -9.540909,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "agadir_10",
@@ -3601,7 +3421,7 @@
       "is_open": true,
       "latitude": 30.42905522107007,
       "longitude": -9.553649761533471,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "agadir_11",
@@ -3621,7 +3441,7 @@
       "is_open": true,
       "latitude": 30.41973066466457,
       "longitude": -9.570798235611754,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "agadir_12",
@@ -3641,7 +3461,7 @@
       "is_open": true,
       "latitude": 30.3849705,
       "longitude": -9.5713955,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "agadir_13",
@@ -3661,7 +3481,7 @@
       "is_open": true,
       "latitude": 30.4107661,
       "longitude": -9.5890907,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "agadir_14",
@@ -3681,7 +3501,7 @@
       "is_open": true,
       "latitude": 30.4122111428174,
       "longitude": -9.570925059417393,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "agadir_15",
@@ -3701,167 +3521,7 @@
       "is_open": true,
       "latitude": 30.39948516417531,
       "longitude": -9.552035760344433,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "agadir_16",
-      "name": "AGADIR OUFFELA",
-      "name_ar": "AGADIR OUFFELA",
-      "address": "Av Med V N° 6 Imm Sabri vers le Port",
-      "address_ar": "Av Med V N° 6 Imm Sabri vers le Port",
-      "phone": "+212528828165",
-      "city": "Agadir",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": null,
-      "longitude": null,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "agadir_17",
-      "name": "AGHARAS",
-      "name_ar": "AGHARAS",
-      "address": "95. Avenue Allal El Fassi, A Cote Ecole Annasr Bouargane",
-      "address_ar": "95. Avenue Allal El Fassi, A Cote Ecole Annasr Bouargane",
-      "phone": "+212528221015",
-      "city": "Agadir",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": null,
-      "longitude": null,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "agadir_18",
-      "name": "BACHOUCHE",
-      "name_ar": "BACHOUCHE",
-      "address": "Extention Dakhla N° 445 En face de la Mosquee OUHOUD Agadir",
-      "address_ar": "Extention Dakhla N° 445 En face de la Mosquee OUHOUD Agadir",
-      "phone": "+212528238207",
-      "city": "Agadir",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": null,
-      "longitude": null,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "agadir_19",
-      "name": "JARDINS DE SOUSS",
-      "name_ar": "Pharmacie Jardins de Souss",
-      "address": "(CGI) A côté d'isslande Hay EL Mohammadi Agadir",
-      "address_ar": "Bd Marrakech N 25 Hay Al Mohammadi",
-      "phone": "+212528228427",
-      "city": "Agadir",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 30.43623230091762,
-      "longitude": -9.569778365612002,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "agadir_20",
-      "name": "LES AMICALES",
-      "name_ar": "Pharmacie les Amicales",
-      "address": "inter Rue Imam Malik et Rue Omar Ibn Alkhtab",
-      "address_ar": "Intersection Rue Imam Malik et rue Omar Ibn Al Khatab.",
-      "phone": "+212528228890",
-      "city": "Agadir",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 30.43092919937668,
-      "longitude": -9.58020791814585,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "agadir_21",
-      "name": "RADY",
-      "name_ar": "Pharmacie Rady",
-      "address": "N° 150, lbn Khaldoun IV Ben Sergao",
-      "address_ar": "Num 150, Ibn Khaldoun IV, Ben Sergao",
-      "phone": "+212528283163",
-      "city": "Agadir",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 30.3905665,
-      "longitude": -9.5736666,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "agadir_22",
-      "name": "Riad Alhouda",
-      "name_ar": "Pharmacie Riad AlHouda",
-      "address": "Salam Houda Bensergao ; Addresse. 1176, hay al houda",
-      "address_ar": "1176, hay Al Houda Agadir",
-      "phone": "+212661364061",
-      "city": "Agadir",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 30.40018333333,
-      "longitude": -9.533656666667,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "agadir_23",
-      "name": "Souk El Had",
-      "name_ar": "Pharmacie Souk El Had",
-      "address": "13 bis, lotiss. kasbah, en face du porte 13",
-      "address_ar": "13 Bis Lot Kasbah en face du porte13",
-      "phone": "+212528226584",
-      "city": "Agadir",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 30.41360770746732,
-      "longitude": -9.58173550286533,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "meknes_1",
@@ -3881,7 +3541,7 @@
       "is_open": true,
       "latitude": 33.84995992805438,
       "longitude": -5.550268630464561,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "meknes_2",
@@ -3901,7 +3561,7 @@
       "is_open": true,
       "latitude": 33.8898604,
       "longitude": -5.5165813,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "meknes_3",
@@ -3921,7 +3581,7 @@
       "is_open": true,
       "latitude": 33.92001666667,
       "longitude": -5.492416666667,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "meknes_4",
@@ -3941,7 +3601,7 @@
       "is_open": true,
       "latitude": 33.8842046,
       "longitude": -5.571007,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "meknes_5",
@@ -3961,7 +3621,7 @@
       "is_open": true,
       "latitude": 33.894082,
       "longitude": -5.544582,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "meknes_6",
@@ -3981,7 +3641,7 @@
       "is_open": true,
       "latitude": 33.9025508,
       "longitude": -5.487393,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "meknes_7",
@@ -4001,7 +3661,7 @@
       "is_open": true,
       "latitude": 33.9004099,
       "longitude": -5.5485418,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "meknes_8",
@@ -4021,7 +3681,7 @@
       "is_open": true,
       "latitude": 33.894082,
       "longitude": -5.544582,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "meknes_9",
@@ -4041,7 +3701,7 @@
       "is_open": true,
       "latitude": 33.87204275837541,
       "longitude": -5.561062742111176,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "meknes_10",
@@ -4061,7 +3721,7 @@
       "is_open": true,
       "latitude": 33.8948427,
       "longitude": -5.5364753,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "meknes_11",
@@ -4081,7 +3741,7 @@
       "is_open": true,
       "latitude": 33.894082,
       "longitude": -5.544582,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "meknes_12",
@@ -4101,7 +3761,7 @@
       "is_open": true,
       "latitude": 33.8730164,
       "longitude": -5.5407299,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "oujda_1",
@@ -4121,7 +3781,7 @@
       "is_open": true,
       "latitude": 34.65570074563151,
       "longitude": -1.919125423302415,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "oujda_2",
@@ -4141,7 +3801,7 @@
       "is_open": true,
       "latitude": 34.65570074563151,
       "longitude": -1.919125423302415,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "oujda_3",
@@ -4161,7 +3821,7 @@
       "is_open": true,
       "latitude": 34.7164362,
       "longitude": -1.9257805,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "oujda_4",
@@ -4181,7 +3841,7 @@
       "is_open": true,
       "latitude": 34.68214008693328,
       "longitude": -1.927333512908804,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "oujda_5",
@@ -4201,7 +3861,7 @@
       "is_open": true,
       "latitude": 34.67527494392044,
       "longitude": -1.863078010397397,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "oujda_6",
@@ -4221,7 +3881,7 @@
       "is_open": true,
       "latitude": 34.6799328,
       "longitude": -1.9035918,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "kenitra_1",
@@ -4241,7 +3901,7 @@
       "is_open": true,
       "latitude": 34.25811286152539,
       "longitude": -6.603186266350596,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "kenitra_2",
@@ -4261,7 +3921,7 @@
       "is_open": true,
       "latitude": 34.23846994913524,
       "longitude": -6.542330909543939,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "kenitra_3",
@@ -4281,7 +3941,7 @@
       "is_open": true,
       "latitude": 34.26120202832725,
       "longitude": -6.55016001953129,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "kenitra_4",
@@ -4301,7 +3961,7 @@
       "is_open": true,
       "latitude": 34.26976182117197,
       "longitude": -6.62258435810624,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "kenitra_5",
@@ -4321,7 +3981,7 @@
       "is_open": true,
       "latitude": 34.23177133311317,
       "longitude": -6.609393577437492,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "kenitra_6",
@@ -4341,13 +4001,13 @@
       "is_open": true,
       "latitude": 34.26134818051723,
       "longitude": -6.550239120432782,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "tetouan_1",
       "name": "Pharmacie Jamaa Afailal",
       "name_ar": "Pharmacie Jamaa Afailal",
-      "address": "107, av sidi mohamed elkharraz Tetouan",
+      "address": "107, Av Sidi Mohamed Elkharraz",
       "address_ar": "107, av sidi mohamed elkharraz Tetouan",
       "phone": "+212539973704",
       "city": "Tétouan",
@@ -4356,18 +4016,18 @@
       "duty_category": "night",
       "duty_label_fr": "Garde de Nuit",
       "duty_label_ar": "حراسة ليلية",
-      "duty_hours_fr": "23:00 - 08:00 (Garde de Nuit)",
-      "duty_hours_ar": "23:00 - 08:00 (حراسة ليلية)",
+      "duty_hours_fr": "22:06 - 09:00 (Garde de Nuit)",
+      "duty_hours_ar": "22:06 - 09:00 (حراسة ليلية)",
       "is_open": true,
       "latitude": 35.5789557,
       "longitude": -5.3599015,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "tetouan_2",
       "name": "Pharmacie Touebla",
       "name_ar": "Pharmacie Touebla",
-      "address": "10 Rue Nahr Souss Touebla Tetouan",
+      "address": "10 zankat nahr souss .touibla",
       "address_ar": "10 Rue Nahr Souss Touebla Tetouan",
       "phone": "+212539712288",
       "city": "Tétouan",
@@ -4376,58 +4036,18 @@
       "duty_category": "night",
       "duty_label_fr": "Garde de Nuit",
       "duty_label_ar": "حراسة ليلية",
-      "duty_hours_fr": "23:00 - 08:00 (Garde de Nuit)",
-      "duty_hours_ar": "23:00 - 08:00 (حراسة ليلية)",
+      "duty_hours_fr": "22:06 - 09:00 (Garde de Nuit)",
+      "duty_hours_ar": "22:06 - 09:00 (حراسة ليلية)",
       "is_open": true,
       "latitude": 35.56488333333,
       "longitude": -5.398433333333,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "tetouan_3",
-      "name": "Ben Haddad",
-      "name_ar": "Ben Haddad",
-      "address": "Av des F.A.R route de marjane en face de résidence du consulat d'ESPAGNE",
-      "address_ar": "Av des F.A.R route de marjane en face de résidence du consulat d'ESPAGNE",
-      "phone": "+212539996719",
-      "city": "Tétouan",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 35.59617,
-      "longitude": -5.339913,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "tetouan_4",
-      "name": "Jaber Ibn Hayan",
-      "name_ar": "Jaber Ibn Hayan",
-      "address": "Rue Slaoui N 3 en face du lycée Jabir Ibn Hayane Al Hamama Al Baidaa",
-      "address_ar": "Rue Slaoui N 3 en face du lycée Jabir Ibn Hayane Al Hamama Al Baidaa",
-      "phone": "+212539700173",
-      "city": "Tétouan",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 35.56929031922799,
-      "longitude": -5.384957645568844,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "tetouan_5",
       "name": "Pharmacie Achifaa",
       "name_ar": "Pharmacie Achifaa",
-      "address": "avenue Mohamed torees, n17",
+      "address": "17 av. Mohamed Torres Tetouan",
       "address_ar": "avenue Mohamed torees, n17",
       "phone": "+212539965511",
       "city": "Tétouan",
@@ -4436,115 +4056,15 @@
       "duty_category": "weekend",
       "duty_label_fr": "Garde Jour / Weekend",
       "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
       "is_open": true,
       "latitude": 35.5695946717637,
       "longitude": -5.371879194412227,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "tetouan_6",
-      "name": "Pharmacie Aïn Melloul",
-      "name_ar": "Pharmacie Aïn Melloul",
-      "address": "N 14, Avenue El Joulane, Rue El Fanous",
-      "address_ar": "N 14, Avenue El Joulane, Rue El Fanous",
-      "phone": "+212539715451",
-      "city": "Tétouan",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 35.58407408014853,
-      "longitude": -5.341625888381,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "tetouan_7",
-      "name": "Pharmacie Birouni",
-      "name_ar": "Pharmacie Birouni",
-      "address": "Avenue Abdelkhalek Torres",
-      "address_ar": "Avenue Abdelkhalek Torres",
-      "phone": "+212539973010",
-      "city": "Tétouan",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 35.5763375,
-      "longitude": -5.3411312,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "tetouan_8",
-      "name": "Pharmacie Dersa principale",
-      "name_ar": "Pharmacie Dersa principale",
-      "address": "606, Av. Otman Ibn Affane Jbel Dersa,",
-      "address_ar": "606, Av. Otman Ibn Affane Jbel Dersa,",
-      "phone": "+212539710585",
-      "city": "Tétouan",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 35.57816452170182,
-      "longitude": -5.377512045744459,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "tetouan_9",
-      "name": "Pharmacie Hamza",
-      "name_ar": "Pharmacie Hamza",
-      "address": "394 AV cheikh ben al arbi al alaoui hay touilaa route alkariane",
-      "address_ar": "394 AV cheikh ben al arbi al alaoui hay touilaa route alkariane",
-      "phone": "+212539974844",
-      "city": "Tétouan",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 35.586515,
-      "longitude": -5.3623032,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "tetouan_10",
-      "name": "Pharmacie Ziana",
-      "name_ar": "Pharmacie Ziana",
-      "address": "Avenue Mohamed Ameziane( près du souk ziana)",
-      "address_ar": "Avenue Mohamed Ameziane( près du souk ziana)",
-      "phone": "+212539990190",
-      "city": "Tétouan",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 35.5753321,
-      "longitude": -5.3631949,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "tetouan_11",
+      "id": "tetouan_4",
       "name": "Pharmacie Ahraou",
       "name_ar": "Pharmacie Ahraou",
       "address": "187 bd Al MaEmoun rte Samsa Jamaâ Mezouak TETOUAN",
@@ -4561,10 +4081,70 @@
       "is_open": true,
       "latitude": 35.58105515861968,
       "longitude": -5.400928981864247,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "tetouan_12",
+      "id": "tetouan_5",
+      "name": "Pharmacie Aïn Melloul",
+      "name_ar": "Pharmacie Aïn Melloul",
+      "address": "14 rue ElFannous TETOUAN",
+      "address_ar": "N 14, Avenue El Joulane, Rue El Fanous",
+      "phone": "+212539715451",
+      "city": "Tétouan",
+      "city_ar": "",
+      "duty_type": "weekend_day",
+      "duty_category": "weekend",
+      "duty_label_fr": "Garde Jour / Weekend",
+      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "is_open": true,
+      "latitude": 35.58407408014853,
+      "longitude": -5.341625888381,
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "tetouan_6",
+      "name": "Pharmacie Birouni",
+      "name_ar": "Pharmacie Birouni",
+      "address": "102 Rue Abdelkhalek Torres Tetouan",
+      "address_ar": "Avenue Abdelkhalek Torres",
+      "phone": "+212539973010",
+      "city": "Tétouan",
+      "city_ar": "",
+      "duty_type": "weekend_day",
+      "duty_category": "weekend",
+      "duty_label_fr": "Garde Jour / Weekend",
+      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "is_open": true,
+      "latitude": 35.5763375,
+      "longitude": -5.3411312,
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "tetouan_7",
+      "name": "Pharmacie Dersa principale",
+      "name_ar": "Pharmacie Dersa principale",
+      "address": "606 av. Otman Ibn Affane Jbel Dersa TETOUAN",
+      "address_ar": "606, Av. Otman Ibn Affane Jbel Dersa,",
+      "phone": "+212539710585",
+      "city": "Tétouan",
+      "city_ar": "",
+      "duty_type": "weekend_day",
+      "duty_category": "weekend",
+      "duty_label_fr": "Garde Jour / Weekend",
+      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "is_open": true,
+      "latitude": 35.57816452170182,
+      "longitude": -5.377512045744459,
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "tetouan_8",
       "name": "Pharmacie El Haddad",
       "name_ar": "Pharmacie El Haddad",
       "address": "av des Far rte de Marjane Tetouan",
@@ -4581,7 +4161,47 @@
       "is_open": true,
       "latitude": 35.5638077,
       "longitude": -5.3674151,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "tetouan_9",
+      "name": "Pharmacie Hamza",
+      "name_ar": "Pharmacie Hamza",
+      "address": "394 rue Cheikh Belarbi Alaoui hay Kariane TETOUAN",
+      "address_ar": "394 AV cheikh ben al arbi al alaoui hay touilaa route alkariane",
+      "phone": "+212539974844",
+      "city": "Tétouan",
+      "city_ar": "",
+      "duty_type": "weekend_day",
+      "duty_category": "weekend",
+      "duty_label_fr": "Garde Jour / Weekend",
+      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "is_open": true,
+      "latitude": 35.586515,
+      "longitude": -5.3623032,
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "tetouan_10",
+      "name": "Pharmacie Ziana",
+      "name_ar": "Pharmacie Ziana",
+      "address": "254 rue Mohamed Ameziane Tetouan",
+      "address_ar": "Avenue Mohamed Ameziane( près du souk ziana)",
+      "phone": "+212539990190",
+      "city": "Tétouan",
+      "city_ar": "",
+      "duty_type": "weekend_day",
+      "duty_category": "weekend",
+      "duty_label_fr": "Garde Jour / Weekend",
+      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "is_open": true,
+      "latitude": 35.5753321,
+      "longitude": -5.3631949,
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sale_1",
@@ -4601,7 +4221,7 @@
       "is_open": true,
       "latitude": 34.0474835,
       "longitude": -6.7766831,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sale_2",
@@ -4621,7 +4241,7 @@
       "is_open": true,
       "latitude": 34.05860127565171,
       "longitude": -6.789006073988824,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sale_3",
@@ -4641,7 +4261,7 @@
       "is_open": true,
       "latitude": 34.08161047530331,
       "longitude": -6.782297566263315,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sale_4",
@@ -4661,7 +4281,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sale_5",
@@ -4681,7 +4301,7 @@
       "is_open": true,
       "latitude": 34.0238576,
       "longitude": -6.7733989,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sale_6",
@@ -4701,7 +4321,7 @@
       "is_open": true,
       "latitude": 34.0262217,
       "longitude": -6.7803161,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sale_7",
@@ -4721,7 +4341,7 @@
       "is_open": true,
       "latitude": 34.0569913,
       "longitude": -6.7828524,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sale_8",
@@ -4741,7 +4361,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sale_9",
@@ -4761,7 +4381,7 @@
       "is_open": true,
       "latitude": 34.03064885891341,
       "longitude": -6.809261585492889,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sale_10",
@@ -4781,7 +4401,7 @@
       "is_open": true,
       "latitude": 33.9910626,
       "longitude": -6.7350999,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sale_11",
@@ -4801,7 +4421,7 @@
       "is_open": true,
       "latitude": 34.0275766,
       "longitude": -6.7648426,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sale_12",
@@ -4821,7 +4441,7 @@
       "is_open": true,
       "latitude": 34.04794911034833,
       "longitude": -6.80782988954925,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sale_13",
@@ -4841,7 +4461,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sale_14",
@@ -4861,7 +4481,7 @@
       "is_open": true,
       "latitude": 34.04057736239658,
       "longitude": -6.791898693498544,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sale_15",
@@ -4881,7 +4501,7 @@
       "is_open": true,
       "latitude": 34.06693397649153,
       "longitude": -6.775194941364511,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sale_16",
@@ -4901,7 +4521,7 @@
       "is_open": true,
       "latitude": 34.03667928444501,
       "longitude": -6.823948515426976,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sale_17",
@@ -4921,7 +4541,7 @@
       "is_open": true,
       "latitude": 34.0044267,
       "longitude": -6.7458081,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "temara_1",
@@ -4941,7 +4561,7 @@
       "is_open": true,
       "latitude": 33.93006141228066,
       "longitude": -6.898931065254201,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "temara_2",
@@ -4961,7 +4581,7 @@
       "is_open": true,
       "latitude": 33.90133432814654,
       "longitude": -6.918784694442741,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "temara_3",
@@ -4981,7 +4601,7 @@
       "is_open": true,
       "latitude": 33.93462798075208,
       "longitude": -6.916510860896709,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "temara_4",
@@ -5001,7 +4621,7 @@
       "is_open": true,
       "latitude": 33.92879122235554,
       "longitude": -6.891489925270073,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "temara_5",
@@ -5021,7 +4641,7 @@
       "is_open": true,
       "latitude": 33.9464019,
       "longitude": -6.9330895,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "temara_6",
@@ -5041,7 +4661,7 @@
       "is_open": true,
       "latitude": 33.90375691165075,
       "longitude": -6.932206970977785,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "temara_7",
@@ -5061,7 +4681,7 @@
       "is_open": true,
       "latitude": 33.91353678748732,
       "longitude": -6.906672861914484,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_1",
@@ -5081,7 +4701,7 @@
       "is_open": true,
       "latitude": 33.6830162,
       "longitude": -7.4029048,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_2",
@@ -5101,7 +4721,7 @@
       "is_open": true,
       "latitude": 33.6955762,
       "longitude": -7.3904213,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_3",
@@ -5121,7 +4741,7 @@
       "is_open": true,
       "latitude": 33.6853357,
       "longitude": -7.3788268,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_4",
@@ -5141,7 +4761,7 @@
       "is_open": true,
       "latitude": 33.6747412,
       "longitude": -7.3988139,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_5",
@@ -5161,7 +4781,7 @@
       "is_open": true,
       "latitude": 33.7024003,
       "longitude": -7.36503,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_6",
@@ -5181,7 +4801,7 @@
       "is_open": true,
       "latitude": 33.6859006,
       "longitude": -7.3852446,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_7",
@@ -5201,7 +4821,7 @@
       "is_open": true,
       "latitude": 33.6873622,
       "longitude": -7.381238,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_8",
@@ -5221,7 +4841,7 @@
       "is_open": true,
       "latitude": 33.6902339,
       "longitude": -7.4031761,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_9",
@@ -5241,7 +4861,7 @@
       "is_open": true,
       "latitude": 33.6772975,
       "longitude": -7.3960713,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_10",
@@ -5261,7 +4881,7 @@
       "is_open": true,
       "latitude": 33.6878342,
       "longitude": -7.3797521,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_11",
@@ -5281,7 +4901,7 @@
       "is_open": true,
       "latitude": 33.6808365,
       "longitude": -7.396455,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_12",
@@ -5301,7 +4921,7 @@
       "is_open": true,
       "latitude": 33.6844563,
       "longitude": -7.3931089,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_13",
@@ -5321,7 +4941,7 @@
       "is_open": true,
       "latitude": 33.6945203,
       "longitude": -7.3672399,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_14",
@@ -5341,7 +4961,7 @@
       "is_open": true,
       "latitude": 33.707974,
       "longitude": -7.3469872,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_15",
@@ -5361,7 +4981,7 @@
       "is_open": true,
       "latitude": 33.7059375,
       "longitude": -7.3928928,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_16",
@@ -5381,7 +5001,7 @@
       "is_open": true,
       "latitude": 33.7100034,
       "longitude": -7.3669992,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_17",
@@ -5401,7 +5021,7 @@
       "is_open": true,
       "latitude": 33.7028451,
       "longitude": -7.4134975,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_18",
@@ -5421,7 +5041,7 @@
       "is_open": true,
       "latitude": 33.6972456,
       "longitude": -7.3825103,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_19",
@@ -5441,7 +5061,7 @@
       "is_open": true,
       "latitude": 33.6994359,
       "longitude": -7.3955144,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_20",
@@ -5461,7 +5081,7 @@
       "is_open": true,
       "latitude": 33.6787258,
       "longitude": -7.4309163,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_21",
@@ -5481,7 +5101,7 @@
       "is_open": true,
       "latitude": 33.6974662,
       "longitude": -7.3704898,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_22",
@@ -5501,7 +5121,7 @@
       "is_open": true,
       "latitude": 33.5617665,
       "longitude": -7.6069686,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_23",
@@ -5521,7 +5141,7 @@
       "is_open": true,
       "latitude": 33.700698,
       "longitude": -7.3871103,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_24",
@@ -5541,7 +5161,7 @@
       "is_open": true,
       "latitude": 33.6906178,
       "longitude": -7.3692653,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_25",
@@ -5561,7 +5181,7 @@
       "is_open": true,
       "latitude": 33.7013431,
       "longitude": -7.3812746,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_26",
@@ -5581,7 +5201,7 @@
       "is_open": true,
       "latitude": 33.6996668,
       "longitude": -7.4002529,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "mohammedia_27",
@@ -5601,13 +5221,33 @@
       "is_open": true,
       "latitude": 33.6859006,
       "longitude": -7.3852446,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "el-jadida_1",
+      "name": "Des Nations Unies",
+      "name_ar": "Des Nations Unies",
+      "address": "12, boulevard Allal Fassi, quartier Al Matar",
+      "address_ar": "12, boulevard Allal Fassi, quartier Al Matar",
+      "phone": "+212808541448",
+      "city": "El Jadida",
+      "city_ar": "",
+      "duty_type": "night",
+      "duty_category": "night",
+      "duty_label_fr": "Garde de Nuit",
+      "duty_label_ar": "حراسة ليلية",
+      "duty_hours_fr": "22:06 - 09:00 (Garde de Nuit)",
+      "duty_hours_ar": "22:06 - 09:00 (حراسة ليلية)",
+      "is_open": true,
+      "latitude": 33.22718282564087,
+      "longitude": -8.53167641655628,
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "el-jadida_2",
       "name": "Pharmacie Hakima",
       "name_ar": "Pharmacie Hakima",
-      "address": "31, lotiss. Hakima, Sidi Moussa El jadida",
+      "address": "N 31 LOT HAKIMA QUARTIER SIDI MOUSSA DERIERE LE C.Q.P",
       "address_ar": "31, lotiss. Hakima, Sidi Moussa El jadida",
       "phone": "+212523355653",
       "city": "El Jadida",
@@ -5616,15 +5256,15 @@
       "duty_category": "night",
       "duty_label_fr": "Garde de Nuit",
       "duty_label_ar": "حراسة ليلية",
-      "duty_hours_fr": "23:00 - 08:00 (Garde de Nuit)",
-      "duty_hours_ar": "23:00 - 08:00 (حراسة ليلية)",
+      "duty_hours_fr": "22:06 - 09:00 (Garde de Nuit)",
+      "duty_hours_ar": "22:06 - 09:00 (حراسة ليلية)",
       "is_open": true,
       "latitude": 33.2376084,
       "longitude": -8.4915287,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "el-jadida_2",
+      "id": "el-jadida_3",
       "name": "Pharmacie Omam Motahida",
       "name_ar": "Pharmacie Omam Motahida",
       "address": "12 bd Allal Fassi hay Al Matar El jadida",
@@ -5641,53 +5281,13 @@
       "is_open": true,
       "latitude": 33.2316326,
       "longitude": -8.5007116,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "el-jadida_3",
-      "name": "El Adarissa",
-      "name_ar": "El Adarissa",
-      "address": "N 50 LOT.AL BADR HAY ESSALAM DERRIERE L'ECOLE AZZAYTOUNA",
-      "address_ar": "N 50 LOT.AL BADR HAY ESSALAM DERRIERE L'ECOLE AZZAYTOUNA",
-      "phone": "+212523340041",
-      "city": "El Jadida",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 33.2281458,
-      "longitude": -8.5030153,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "el-jadida_4",
-      "name": "El Mohit",
-      "name_ar": "Pharmacie ElMohit",
-      "address": "104, Av. Mohamed Vi Ex. Jamia Alarabia,",
-      "address_ar": "124, bd Mohammed VI El jadida",
-      "phone": "+212523343754",
-      "city": "El Jadida",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 33.244304,
-      "longitude": -8.463988,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "el-jadida_5",
       "name": "Pharmacie Afw-Allah",
       "name_ar": "Pharmacie Afw-Allah",
-      "address": "24,IMM. ABIR II,LOT.ASMAE I BD AL ALAWIYINE",
+      "address": "bd Al Alaouyine, lotiss. Asmae 2, imm. Abir II lot. 24 El jadida",
       "address_ar": "bd Al Alaouyine, lotiss. Asmae 2, imm. Abir II lot. 24 El jadida",
       "phone": "+212660098354",
       "city": "El Jadida",
@@ -5696,175 +5296,15 @@
       "duty_category": "weekend",
       "duty_label_fr": "Garde Jour / Weekend",
       "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
       "is_open": true,
       "latitude": 33.2369,
       "longitude": -8.526233333333,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "el-jadida_6",
-      "name": "Pharmacie Chateau rouge",
-      "name_ar": "Pharmacie Chateau rouge",
-      "address": "76, Av My Abdelhafid",
-      "address_ar": "76 bd Moulay Abdelhafid El jadida",
-      "phone": "+212523340387",
-      "city": "El Jadida",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 33.2621749,
-      "longitude": -8.5086048,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "el-jadida_7",
-      "name": "Pharmacie Cité Universitaire",
-      "name_ar": "Pharmacie Cité Universitaire",
-      "address": "N 135 LOT EL KAWTAR .AV FACULTES",
-      "address_ar": "135 bd de la Université lot Al Kawtar El jadida",
-      "phone": "+212523342669",
-      "city": "El Jadida",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 33.2245112,
-      "longitude": -8.4828482,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "el-jadida_8",
-      "name": "Pharmacie derb ElHajjar",
-      "name_ar": "Pharmacie derb ElHajjar",
-      "address": "140. DERB EL HAJJAR EN FACE DE L'ECOLE LALLA AMINA",
-      "address_ar": "140, derb El Hajjar El jadida",
-      "phone": "+212523340135",
-      "city": "El Jadida",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 33.2562177,
-      "longitude": -8.5049484,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "el-jadida_9",
-      "name": "Pharmacie du Phare",
-      "name_ar": "Pharmacie du Phare",
-      "address": "121.avenue attarir en face du lycee cadi ayad",
-      "address_ar": "131 bd Attahrir EL JADIDA",
-      "phone": "+212523343977",
-      "city": "El Jadida",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 33.25128333333,
-      "longitude": -8.5136,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "el-jadida_10",
-      "name": "Pharmacie Fadwa",
-      "name_ar": "Pharmacie Fadwa",
-      "address": "N 8.RUE 34. LOT ENNAKHIL AVENUE JABRANE KHALIL",
-      "address_ar": "8 bd Khalil Jabrane lotiss. Annakhil rue 34 El jadida",
-      "phone": "+212523390253",
-      "city": "El Jadida",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 33.2264312,
-      "longitude": -8.5219255,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "el-jadida_11",
-      "name": "Pharmacie Jahidi",
-      "name_ar": "Pharmacie Jahidi",
-      "address": "n 292.Nahj Arrif Qods route marrakech",
-      "address_ar": "292, bd Bir Anzarane, Nahj Rif El Qods El jadida",
-      "phone": "+212523352670",
-      "city": "El Jadida",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 33.229709,
-      "longitude": -8.4937888,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "el-jadida_12",
-      "name": "Pharmacie Karim",
-      "name_ar": "Pharmacie Karim",
-      "address": "N 18en face del'école et derière immeuble OCP",
-      "address_ar": "18 rue Ahmed Tounsi El jadida",
-      "phone": "+212523373867",
-      "city": "El Jadida",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 33.2316326,
-      "longitude": -8.5007116,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "el-jadida_13",
-      "name": "Pharmacie la Victoire",
-      "name_ar": "Pharmacie la Victoire",
-      "address": "NAHJ FAROUK ARRAHALI .MOUIHILA",
-      "address_ar": "1 lotiss. Annasr mouilha El jadida",
-      "phone": "+212523390196",
-      "city": "El Jadida",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 21:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 21:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 33.2316326,
-      "longitude": -8.5007116,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "el-jadida_14",
+      "id": "el-jadida_5",
       "name": "Pharmacie Al Adarissa",
       "name_ar": "Pharmacie Al Adarissa",
       "address": "Hay Assalam lot El Badr n°50 El jadida",
@@ -5881,10 +5321,90 @@
       "is_open": true,
       "latitude": 33.2465224,
       "longitude": -8.4974804,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "el-jadida_15",
+      "id": "el-jadida_6",
+      "name": "Pharmacie Chateau rouge",
+      "name_ar": "Pharmacie Chateau rouge",
+      "address": "76 bd Moulay Abdelhafid El jadida",
+      "address_ar": "76 bd Moulay Abdelhafid El jadida",
+      "phone": "+212523340387",
+      "city": "El Jadida",
+      "city_ar": "",
+      "duty_type": "weekend_day",
+      "duty_category": "weekend",
+      "duty_label_fr": "Garde Jour / Weekend",
+      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "is_open": true,
+      "latitude": 33.2621749,
+      "longitude": -8.5086048,
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "el-jadida_7",
+      "name": "Pharmacie Cité Universitaire",
+      "name_ar": "Pharmacie Cité Universitaire",
+      "address": "135 bd de la Université lot Al Kawtar El jadida",
+      "address_ar": "135 bd de la Université lot Al Kawtar El jadida",
+      "phone": "+212523342669",
+      "city": "El Jadida",
+      "city_ar": "",
+      "duty_type": "weekend_day",
+      "duty_category": "weekend",
+      "duty_label_fr": "Garde Jour / Weekend",
+      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "is_open": true,
+      "latitude": 33.2245112,
+      "longitude": -8.4828482,
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "el-jadida_8",
+      "name": "Pharmacie derb ElHajjar",
+      "name_ar": "Pharmacie derb ElHajjar",
+      "address": "140, derb El Hajjar El jadida",
+      "address_ar": "140, derb El Hajjar El jadida",
+      "phone": "+212523340135",
+      "city": "El Jadida",
+      "city_ar": "",
+      "duty_type": "weekend_day",
+      "duty_category": "weekend",
+      "duty_label_fr": "Garde Jour / Weekend",
+      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "is_open": true,
+      "latitude": 33.2562177,
+      "longitude": -8.5049484,
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "el-jadida_9",
+      "name": "Pharmacie du Phare",
+      "name_ar": "Pharmacie du Phare",
+      "address": "131 bd Attahrir EL JADIDA",
+      "address_ar": "131 bd Attahrir EL JADIDA",
+      "phone": "+212523343977",
+      "city": "El Jadida",
+      "city_ar": "",
+      "duty_type": "weekend_day",
+      "duty_category": "weekend",
+      "duty_label_fr": "Garde Jour / Weekend",
+      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "is_open": true,
+      "latitude": 33.25128333333,
+      "longitude": -8.5136,
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "el-jadida_10",
       "name": "Pharmacie ElMohit",
       "name_ar": "Pharmacie ElMohit",
       "address": "124, bd Mohammed VI El jadida",
@@ -5901,13 +5421,93 @@
       "is_open": true,
       "latitude": 33.244304,
       "longitude": -8.463988,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "el-jadida_11",
+      "name": "Pharmacie Fadwa",
+      "name_ar": "Pharmacie Fadwa",
+      "address": "8 bd Khalil Jabrane lotiss. Annakhil rue 34 El jadida",
+      "address_ar": "8 bd Khalil Jabrane lotiss. Annakhil rue 34 El jadida",
+      "phone": "+212523390253",
+      "city": "El Jadida",
+      "city_ar": "",
+      "duty_type": "weekend_day",
+      "duty_category": "weekend",
+      "duty_label_fr": "Garde Jour / Weekend",
+      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "is_open": true,
+      "latitude": 33.2264312,
+      "longitude": -8.5219255,
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "el-jadida_12",
+      "name": "Pharmacie Jahidi",
+      "name_ar": "Pharmacie Jahidi",
+      "address": "292, bd Bir Anzarane, Nahj Rif El Qods El jadida",
+      "address_ar": "292, bd Bir Anzarane, Nahj Rif El Qods El jadida",
+      "phone": "+212523352670",
+      "city": "El Jadida",
+      "city_ar": "",
+      "duty_type": "weekend_day",
+      "duty_category": "weekend",
+      "duty_label_fr": "Garde Jour / Weekend",
+      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "is_open": true,
+      "latitude": 33.229709,
+      "longitude": -8.4937888,
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "el-jadida_13",
+      "name": "Pharmacie Karim",
+      "name_ar": "Pharmacie Karim",
+      "address": "18 rue Ahmed Tounsi El jadida",
+      "address_ar": "18 rue Ahmed Tounsi El jadida",
+      "phone": "+212523373867",
+      "city": "El Jadida",
+      "city_ar": "",
+      "duty_type": "weekend_day",
+      "duty_category": "weekend",
+      "duty_label_fr": "Garde Jour / Weekend",
+      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "is_open": true,
+      "latitude": 33.2316326,
+      "longitude": -8.5007116,
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "el-jadida_14",
+      "name": "Pharmacie la Victoire",
+      "name_ar": "Pharmacie la Victoire",
+      "address": "1 lotiss. Annasr mouilha El jadida",
+      "address_ar": "1 lotiss. Annasr mouilha El jadida",
+      "phone": "+212523390196",
+      "city": "El Jadida",
+      "city_ar": "",
+      "duty_type": "weekend_day",
+      "duty_category": "weekend",
+      "duty_label_fr": "Garde Jour / Weekend",
+      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "is_open": true,
+      "latitude": 33.2316326,
+      "longitude": -8.5007116,
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "safi_1",
       "name": "Pharmacie Attae",
       "name_ar": "Pharmacie Attae",
-      "address": "Sidi Abdelkerim 1 lot. 173 Safi",
+      "address": "Quartier Essalam, Avenue Ennasr, près du Hammam Al Kotayba",
       "address_ar": "Sidi Abdelkerim 1 lot. 173 Safi",
       "phone": "+212524668353",
       "city": "Safi",
@@ -5916,18 +5516,18 @@
       "duty_category": "night",
       "duty_label_fr": "Garde de Nuit",
       "duty_label_ar": "حراسة ليلية",
-      "duty_hours_fr": "23:00 - 08:00 (Garde de Nuit)",
-      "duty_hours_ar": "23:00 - 08:00 (حراسة ليلية)",
+      "duty_hours_fr": "22:06 - 09:00 (Garde de Nuit)",
+      "duty_hours_ar": "22:06 - 09:00 (حراسة ليلية)",
       "is_open": true,
       "latitude": 32.3008151,
       "longitude": -9.2272033,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "safi_2",
       "name": "Pharmacie la Vallée",
       "name_ar": "Pharmacie la Vallée",
-      "address": "7 bd Hassan II - Autre ville ang. dar Si Aissa imm.A4 Safi",
+      "address": "7, boulevard Hassan II, angle rue Dar Si Aïssa, immeuble A4, Safi",
       "address_ar": "7 bd Hassan II - Autre ville ang. dar Si Aissa imm.A4 Safi",
       "phone": "+212524621010",
       "city": "Safi",
@@ -5936,18 +5536,18 @@
       "duty_category": "night",
       "duty_label_fr": "Garde de Nuit",
       "duty_label_ar": "حراسة ليلية",
-      "duty_hours_fr": "23:00 - 08:00 (Garde de Nuit)",
-      "duty_hours_ar": "23:00 - 08:00 (حراسة ليلية)",
+      "duty_hours_fr": "22:06 - 09:00 (Garde de Nuit)",
+      "duty_hours_ar": "22:06 - 09:00 (حراسة ليلية)",
       "is_open": true,
       "latitude": 32.3008151,
       "longitude": -9.2272033,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "safi_3",
       "name": "Pharmacie Tazi",
       "name_ar": "Pharmacie Tazi",
-      "address": "2, Lot Fnait , Manazile Baladia Sidi Ouassel Safi",
+      "address": "2, Lot Fnait , Manazile Baladia Sidi Ouassel",
       "address_ar": "2, Lot Fnait , Manazile Baladia Sidi Ouassel Safi",
       "phone": "+212524650221",
       "city": "Safi",
@@ -5956,18 +5556,18 @@
       "duty_category": "night",
       "duty_label_fr": "Garde de Nuit",
       "duty_label_ar": "حراسة ليلية",
-      "duty_hours_fr": "23:00 - 08:00 (Garde de Nuit)",
-      "duty_hours_ar": "23:00 - 08:00 (حراسة ليلية)",
+      "duty_hours_fr": "22:06 - 09:00 (Garde de Nuit)",
+      "duty_hours_ar": "22:06 - 09:00 (حراسة ليلية)",
       "is_open": true,
       "latitude": 32.2641058,
       "longitude": -9.247046,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "safi_4",
       "name": "Pharmacie Al Massira",
       "name_ar": "Pharmacie Al Massira",
-      "address": "42 lotis. Massira",
+      "address": "42 lotis. Massira Safi",
       "address_ar": "42 lotis. Massira",
       "phone": "+212524627224",
       "city": "Safi",
@@ -5976,18 +5576,18 @@
       "duty_category": "weekend",
       "duty_label_fr": "Garde Jour / Weekend",
       "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 22:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 22:00 (حراسة نهارية / نهاية الأسبوع)",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
       "is_open": true,
       "latitude": 32.31276281595027,
       "longitude": -9.212494582031248,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "safi_5",
       "name": "Pharmacie Bensassi",
       "name_ar": "Pharmacie Bensassi",
-      "address": "56, route Dar Caid, rue 16",
+      "address": "56 rte dar Caid rue 16 Safi",
       "address_ar": "56, route Dar Caid, rue 16",
       "phone": "+212524625635",
       "city": "Safi",
@@ -5996,18 +5596,18 @@
       "duty_category": "weekend",
       "duty_label_fr": "Garde Jour / Weekend",
       "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 22:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 22:00 (حراسة نهارية / نهاية الأسبوع)",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
       "is_open": true,
       "latitude": 32.27473523790147,
       "longitude": -9.231610685680387,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "safi_6",
       "name": "Pharmacie Lafraidi",
       "name_ar": "Pharmacie Lafraidi",
-      "address": "Route Sidi Abdelkrim",
+      "address": "330 Lot. Sidi Abdelkerim SAFI",
       "address_ar": "Route Sidi Abdelkrim",
       "phone": "+212524668073",
       "city": "Safi",
@@ -6016,18 +5616,18 @@
       "duty_category": "weekend",
       "duty_label_fr": "Garde Jour / Weekend",
       "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 22:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 22:00 (حراسة نهارية / نهاية الأسبوع)",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
       "is_open": true,
       "latitude": 32.3008151,
       "longitude": -9.2272033,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "safi_7",
       "name": "Pharmacie Populaire",
       "name_ar": "Pharmacie Populaire",
-      "address": "Angle Avenue Boujdour and Avenue des Phosphates, Quartier Corse",
+      "address": "quartier ElQors SAFI",
       "address_ar": "Angle Avenue Boujdour and Avenue des Phosphates, Quartier Corse",
       "phone": "+212524652584",
       "city": "Safi",
@@ -6036,12 +5636,12 @@
       "duty_category": "weekend",
       "duty_label_fr": "Garde Jour / Weekend",
       "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 22:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 22:00 (حراسة نهارية / نهاية الأسبوع)",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
       "is_open": true,
       "latitude": 32.2743134091316,
       "longitude": -9.245360866338865,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "beni-mellal_1",
@@ -6061,7 +5661,7 @@
       "is_open": true,
       "latitude": 32.3508539,
       "longitude": -6.3593513,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "beni-mellal_2",
@@ -6081,7 +5681,7 @@
       "is_open": true,
       "latitude": 32.3208565726087,
       "longitude": -6.356912861446387,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "beni-mellal_3",
@@ -6101,7 +5701,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "beni-mellal_4",
@@ -6121,7 +5721,7 @@
       "is_open": true,
       "latitude": 32.3508539,
       "longitude": -6.3593513,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "beni-mellal_5",
@@ -6141,7 +5741,7 @@
       "is_open": true,
       "latitude": 32.342443,
       "longitude": -6.375799,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "nador_1",
@@ -6161,7 +5761,7 @@
       "is_open": true,
       "latitude": 35.174677,
       "longitude": -2.923315,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "nador_2",
@@ -6181,7 +5781,7 @@
       "is_open": true,
       "latitude": 35.175195,
       "longitude": -2.9226667,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "nador_3",
@@ -6201,7 +5801,7 @@
       "is_open": true,
       "latitude": 35.1538,
       "longitude": -2.98865,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "nador_4",
@@ -6221,7 +5821,7 @@
       "is_open": true,
       "latitude": 35.1737151,
       "longitude": -2.9203442,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "nador_5",
@@ -6241,7 +5841,7 @@
       "is_open": true,
       "latitude": 35.1684157,
       "longitude": -2.9447268,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "nador_6",
@@ -6261,7 +5861,7 @@
       "is_open": true,
       "latitude": 35.1785388,
       "longitude": -2.9240485,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "nador_7",
@@ -6281,7 +5881,7 @@
       "is_open": true,
       "latitude": 35.1629445,
       "longitude": -2.9757236,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "nador_8",
@@ -6301,13 +5901,13 @@
       "is_open": true,
       "latitude": 35.17151666667,
       "longitude": -2.928833333333,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "khouribga_1",
       "name": "Pharmacie Baghdad",
       "name_ar": "Pharmacie Baghdad",
-      "address": "556 rue Baghdad Khouribga",
+      "address": "N 556 Rue Baghdad",
       "address_ar": "N 556 Rue Baghdad",
       "phone": "+212523491676",
       "city": "Khouribga",
@@ -6316,15 +5916,35 @@
       "duty_category": "night",
       "duty_label_fr": "Garde de Nuit",
       "duty_label_ar": "حراسة ليلية",
-      "duty_hours_fr": "23:00 - 08:00 (Garde de Nuit)",
-      "duty_hours_ar": "23:00 - 08:00 (حراسة ليلية)",
+      "duty_hours_fr": "22:06 - 08:00 (Garde de Nuit)",
+      "duty_hours_ar": "22:06 - 08:00 (حراسة ليلية)",
       "is_open": true,
       "latitude": 32.88054497509125,
       "longitude": -6.923464476190879,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "khouribga_2",
+      "name": "romouz alkhair",
+      "name_ar": "romouz alkhair",
+      "address": "46 lotiss. Romouz Khair Imm 1",
+      "address_ar": "46 lotiss. Romouz Khair Imm 1",
+      "phone": "+212523585909",
+      "city": "Khouribga",
+      "city_ar": "",
+      "duty_type": "night",
+      "duty_category": "night",
+      "duty_label_fr": "Garde de Nuit",
+      "duty_label_ar": "حراسة ليلية",
+      "duty_hours_fr": "22:06 - 08:00 (Garde de Nuit)",
+      "duty_hours_ar": "22:06 - 08:00 (حراسة ليلية)",
+      "is_open": true,
+      "latitude": 32.90518778264264,
+      "longitude": -6.945001684583707,
+      "verified_at": "2026-12-07 01:25"
+    },
+    {
+      "id": "khouribga_3",
       "name": "Pharmacie Romouz Khair",
       "name_ar": "Pharmacie Romouz Khair",
       "address": "46 lotiss. Romouz Khair Khouribga - Maroc",
@@ -6341,13 +5961,13 @@
       "is_open": true,
       "latitude": 32.886023,
       "longitude": -6.9208655,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "khouribga_3",
+      "id": "khouribga_4",
       "name": "Pharmacie Ibn Yassine",
       "name_ar": "Pharmacie Ibn Yassine",
-      "address": "362 hay ElHana",
+      "address": "362 hay ElHana Khouribga",
       "address_ar": "362 hay ElHana Khouribga",
       "phone": "+212523491087",
       "city": "Khouribga",
@@ -6356,18 +5976,18 @@
       "duty_category": "weekend",
       "duty_label_fr": "Garde Jour / Weekend",
       "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 20:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
       "is_open": true,
       "latitude": 32.870474,
       "longitude": -6.916742,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "khouribga_4",
+      "id": "khouribga_5",
       "name": "Pharmacie Pasteur",
       "name_ar": "Pharmacie Pasteur",
-      "address": "N 45 Lotissement El Aidi",
+      "address": "lotiss. El Aidi n° 45 Khouribga",
       "address_ar": "lotiss. El Aidi n° 45 Khouribga",
       "phone": "+212523564785",
       "city": "Khouribga",
@@ -6376,18 +5996,18 @@
       "duty_category": "weekend",
       "duty_label_fr": "Garde Jour / Weekend",
       "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 20:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
       "is_open": true,
       "latitude": 32.8997989,
       "longitude": -6.9156162,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
-      "id": "khouribga_5",
+      "id": "khouribga_6",
       "name": "Pharmacie Tariq",
       "name_ar": "Pharmacie Tariq",
-      "address": "305 Boulevard Abderrahim Bouabid",
+      "address": "305, bd Abderrahim Bouabid , q. AlAmal Khouribga",
       "address_ar": "305, bd Abderrahim Bouabid , q. AlAmal Khouribga",
       "phone": "+212523560323",
       "city": "Khouribga",
@@ -6396,32 +6016,12 @@
       "duty_category": "weekend",
       "duty_label_fr": "Garde Jour / Weekend",
       "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 20:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
+      "duty_hours_fr": "08:00 - 20:00 (Garde Jour / Weekend)",
+      "duty_hours_ar": "08:00 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
       "is_open": true,
       "latitude": 32.8827229,
       "longitude": -6.931639,
-      "verified_at": "2026-12-06 17:21"
-    },
-    {
-      "id": "khouribga_6",
-      "name": "tawfiq",
-      "name_ar": "tawfiq",
-      "address": "ANCIENNE MÉDINA DU SÉCHAGE, 251",
-      "address_ar": "ANCIENNE MÉDINA DU SÉCHAGE, 251",
-      "phone": "+212663406371",
-      "city": "Khouribga",
-      "city_ar": "",
-      "duty_type": "weekend_day",
-      "duty_category": "weekend",
-      "duty_label_fr": "Garde Jour / Weekend",
-      "duty_label_ar": "حراسة نهارية / نهاية الأسبوع",
-      "duty_hours_fr": "12:04 - 20:00 (Garde Jour / Weekend)",
-      "duty_hours_ar": "12:04 - 20:00 (حراسة نهارية / نهاية الأسبوع)",
-      "is_open": true,
-      "latitude": 32.88090366937292,
-      "longitude": -6.896184309417721,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "settat_1",
@@ -6441,7 +6041,7 @@
       "is_open": true,
       "latitude": 32.99551299499925,
       "longitude": -7.628659731784615,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "settat_2",
@@ -6461,7 +6061,7 @@
       "is_open": true,
       "latitude": 32.99814027552034,
       "longitude": -7.605869798023927,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "settat_3",
@@ -6481,7 +6081,7 @@
       "is_open": true,
       "latitude": 32.9932431,
       "longitude": -7.6169365,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "settat_4",
@@ -6501,7 +6101,7 @@
       "is_open": true,
       "latitude": 33.00683378843409,
       "longitude": -7.632180465266849,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "settat_5",
@@ -6521,7 +6121,7 @@
       "is_open": true,
       "latitude": 32.992819,
       "longitude": -7.636312,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "berrechid_1",
@@ -6541,7 +6141,7 @@
       "is_open": true,
       "latitude": 33.2634043,
       "longitude": -7.5883225,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "berrechid_2",
@@ -6561,7 +6161,7 @@
       "is_open": true,
       "latitude": 33.25710408172753,
       "longitude": -7.573421130853061,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "berrechid_3",
@@ -6581,7 +6181,7 @@
       "is_open": true,
       "latitude": 33.2716669,
       "longitude": -7.577227,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "berrechid_4",
@@ -6601,7 +6201,7 @@
       "is_open": true,
       "latitude": 33.27426,
       "longitude": -7.571736,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "khemisset_1",
@@ -6621,7 +6221,7 @@
       "is_open": true,
       "latitude": 33.8344153,
       "longitude": -6.0765838,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "khemisset_2",
@@ -6641,7 +6241,7 @@
       "is_open": true,
       "latitude": 33.80309098390209,
       "longitude": -6.075527046769236,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "laayoune_1",
@@ -6661,7 +6261,7 @@
       "is_open": true,
       "latitude": 27.13139644568794,
       "longitude": -13.14462979607039,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "laayoune_2",
@@ -6681,7 +6281,7 @@
       "is_open": true,
       "latitude": 27.1576272,
       "longitude": -13.1994775,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "laayoune_3",
@@ -6701,7 +6301,7 @@
       "is_open": true,
       "latitude": 27.14093265053929,
       "longitude": -13.19244202123067,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "laayoune_4",
@@ -6721,7 +6321,7 @@
       "is_open": true,
       "latitude": 27.1500384,
       "longitude": -13.1990758,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "dakhla_1",
@@ -6761,7 +6361,7 @@
       "is_open": true,
       "latitude": 28.9999533,
       "longitude": -10.0450688,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "guelmim_2",
@@ -6781,7 +6381,7 @@
       "is_open": true,
       "latitude": 28.9917005,
       "longitude": -10.0662456,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "guelmim_3",
@@ -6801,7 +6401,7 @@
       "is_open": true,
       "latitude": 28.99621771483654,
       "longitude": -10.04487976208497,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "guelmim_4",
@@ -6821,7 +6421,7 @@
       "is_open": true,
       "latitude": 28.9765058,
       "longitude": -10.0646789,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "taza_1",
@@ -6841,7 +6441,7 @@
       "is_open": true,
       "latitude": 34.2213477,
       "longitude": -4.0082078,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "taza_2",
@@ -6861,7 +6461,7 @@
       "is_open": true,
       "latitude": 34.227437,
       "longitude": -3.993605,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "taza_3",
@@ -6881,7 +6481,7 @@
       "is_open": true,
       "latitude": 34.2328243,
       "longitude": -4.008627,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "taza_4",
@@ -6901,7 +6501,7 @@
       "is_open": true,
       "latitude": 34.2118283,
       "longitude": -4.01765,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "taza_5",
@@ -6921,7 +6521,7 @@
       "is_open": true,
       "latitude": 34.2222035,
       "longitude": -4.0081151,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "taza_6",
@@ -6941,7 +6541,7 @@
       "is_open": true,
       "latitude": 34.227437,
       "longitude": -3.993605,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "errachidia_1",
@@ -6961,7 +6561,7 @@
       "is_open": true,
       "latitude": 31.927236,
       "longitude": -4.4284985,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "errachidia_2",
@@ -6981,7 +6581,7 @@
       "is_open": true,
       "latitude": 31.9306119,
       "longitude": -4.4264462,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "errachidia_3",
@@ -7001,7 +6601,7 @@
       "is_open": true,
       "latitude": 31.9362284,
       "longitude": -4.3994034,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "errachidia_4",
@@ -7021,7 +6621,7 @@
       "is_open": true,
       "latitude": 31.9425213,
       "longitude": -4.4516794,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "ouarzazate_1",
@@ -7041,7 +6641,7 @@
       "is_open": true,
       "latitude": 30.926379,
       "longitude": -6.889765,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "ouarzazate_2",
@@ -7061,7 +6661,7 @@
       "is_open": true,
       "latitude": 30.9259676,
       "longitude": -6.9227201,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "ouarzazate_3",
@@ -7081,7 +6681,7 @@
       "is_open": true,
       "latitude": 30.9230419,
       "longitude": -6.8973273,
-      "verified_at": "2026-12-06 17:21"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "essaouira_1",
@@ -7101,7 +6701,7 @@
       "is_open": true,
       "latitude": 31.5134786,
       "longitude": -9.7616224,
-      "verified_at": "2026-12-06 17:22"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "al-hoceima_1",
@@ -7121,7 +6721,7 @@
       "is_open": true,
       "latitude": 35.25202224209329,
       "longitude": -3.934262155819706,
-      "verified_at": "2026-12-06 17:22"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "berkane_1",
@@ -7141,7 +6741,7 @@
       "is_open": true,
       "latitude": 34.920814,
       "longitude": -2.313516,
-      "verified_at": "2026-12-06 17:22"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "berkane_2",
@@ -7161,7 +6761,7 @@
       "is_open": true,
       "latitude": 34.9279035,
       "longitude": -2.3338719,
-      "verified_at": "2026-12-06 17:22"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "berkane_3",
@@ -7181,7 +6781,7 @@
       "is_open": true,
       "latitude": 34.9173236,
       "longitude": -2.3276881,
-      "verified_at": "2026-12-06 17:22"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sidi-kacem_1",
@@ -7201,7 +6801,7 @@
       "is_open": true,
       "latitude": 34.2260172,
       "longitude": -5.7129164,
-      "verified_at": "2026-12-06 17:22"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sidi-kacem_2",
@@ -7221,7 +6821,7 @@
       "is_open": true,
       "latitude": 34.2301769,
       "longitude": -5.7272875,
-      "verified_at": "2026-12-06 17:22"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sidi-slimane_1",
@@ -7241,7 +6841,7 @@
       "is_open": true,
       "latitude": 34.2512356,
       "longitude": -5.9293886,
-      "verified_at": "2026-12-06 17:22"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sidi-slimane_2",
@@ -7261,7 +6861,7 @@
       "is_open": true,
       "latitude": 34.2527065,
       "longitude": -5.9169654,
-      "verified_at": "2026-12-06 17:22"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sidi-slimane_3",
@@ -7281,7 +6881,7 @@
       "is_open": true,
       "latitude": 34.2667181,
       "longitude": -5.9343664,
-      "verified_at": "2026-12-06 17:22"
+      "verified_at": "2026-12-07 01:25"
     },
     {
       "id": "sidi-slimane_4",
@@ -7301,7 +6901,7 @@
       "is_open": true,
       "latitude": 34.2663327,
       "longitude": -5.9254978,
-      "verified_at": "2026-12-06 17:22"
+      "verified_at": "2026-12-07 01:25"
     }
   ]
 }
