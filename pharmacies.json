@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T15:16:03.556790",
+  "last_updated": "2026-12-17T22:59:18.016663",
   "total_count": 345,
   "cities_covered": 33,
   "pharmacies": [
@@ -21,7 +21,7 @@
       "is_open": true,
       "latitude": 33.57263199241844,
       "longitude": -7.516829957989166,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_2",
@@ -41,7 +41,7 @@
       "is_open": true,
       "latitude": 33.5136376,
       "longitude": -7.6436359,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_3",
@@ -61,7 +61,7 @@
       "is_open": true,
       "latitude": 33.5823471,
       "longitude": -7.530336,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_4",
@@ -81,7 +81,7 @@
       "is_open": true,
       "latitude": 33.5553578,
       "longitude": -7.6899021,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_5",
@@ -101,7 +101,7 @@
       "is_open": true,
       "latitude": 33.61635191295379,
       "longitude": -7.529369582841916,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_6",
@@ -121,7 +121,7 @@
       "is_open": true,
       "latitude": 33.615338,
       "longitude": -7.5032413,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_7",
@@ -141,7 +141,7 @@
       "is_open": true,
       "latitude": 33.6021541,
       "longitude": -7.5240977,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_8",
@@ -161,7 +161,7 @@
       "is_open": true,
       "latitude": 33.5103443,
       "longitude": -7.6905007,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_9",
@@ -181,7 +181,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_10",
@@ -201,7 +201,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_11",
@@ -221,7 +221,7 @@
       "is_open": true,
       "latitude": 33.6191706,
       "longitude": -7.4894799,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_12",
@@ -241,7 +241,7 @@
       "is_open": true,
       "latitude": 33.57611,
       "longitude": -7.6259571,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_13",
@@ -261,7 +261,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_14",
@@ -281,7 +281,7 @@
       "is_open": true,
       "latitude": 33.541518,
       "longitude": -7.687662,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_15",
@@ -301,7 +301,7 @@
       "is_open": true,
       "latitude": 33.533122,
       "longitude": -7.674829,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_16",
@@ -321,7 +321,7 @@
       "is_open": true,
       "latitude": 33.6188956,
       "longitude": -7.5317777,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_17",
@@ -341,7 +341,7 @@
       "is_open": true,
       "latitude": 33.5718648,
       "longitude": -7.6534675,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_18",
@@ -361,7 +361,7 @@
       "is_open": true,
       "latitude": 33.5314066,
       "longitude": -7.5888743,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_19",
@@ -381,7 +381,7 @@
       "is_open": true,
       "latitude": 33.5402403,
       "longitude": -7.5776133,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_20",
@@ -401,7 +401,7 @@
       "is_open": true,
       "latitude": 33.56204,
       "longitude": -7.6724863,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_21",
@@ -421,7 +421,7 @@
       "is_open": true,
       "latitude": 33.5257973,
       "longitude": -7.6451379,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_22",
@@ -441,7 +441,7 @@
       "is_open": true,
       "latitude": 33.2567586,
       "longitude": -7.5783227,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_23",
@@ -461,7 +461,7 @@
       "is_open": true,
       "latitude": 33.5903388,
       "longitude": -7.5143152,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_24",
@@ -481,7 +481,7 @@
       "is_open": true,
       "latitude": 33.587344,
       "longitude": -7.627987,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_25",
@@ -501,7 +501,7 @@
       "is_open": true,
       "latitude": 33.583658,
       "longitude": -7.504683,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_26",
@@ -521,7 +521,7 @@
       "is_open": true,
       "latitude": 33.58575829592104,
       "longitude": -7.552072427447514,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_27",
@@ -541,7 +541,7 @@
       "is_open": true,
       "latitude": 33.550711,
       "longitude": -7.670416,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_28",
@@ -561,7 +561,7 @@
       "is_open": true,
       "latitude": 33.5865674,
       "longitude": -7.4835211,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_29",
@@ -581,7 +581,7 @@
       "is_open": true,
       "latitude": 33.5994227,
       "longitude": -7.5743839,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_30",
@@ -601,7 +601,7 @@
       "is_open": true,
       "latitude": 33.60404605059107,
       "longitude": -7.482476717673691,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_31",
@@ -621,7 +621,7 @@
       "is_open": true,
       "latitude": 33.52768841600548,
       "longitude": -7.613311369182247,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_32",
@@ -641,7 +641,7 @@
       "is_open": true,
       "latitude": 33.54931743758089,
       "longitude": -7.599667662603478,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_33",
@@ -661,7 +661,7 @@
       "is_open": true,
       "latitude": 33.55276064129984,
       "longitude": -7.594411409326299,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_34",
@@ -681,7 +681,7 @@
       "is_open": true,
       "latitude": 33.6177938,
       "longitude": -7.5463805,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_35",
@@ -701,7 +701,7 @@
       "is_open": true,
       "latitude": 33.5981895,
       "longitude": -7.6476276,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_36",
@@ -721,7 +721,7 @@
       "is_open": true,
       "latitude": 33.5525532,
       "longitude": -7.6784791,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_37",
@@ -741,7 +741,7 @@
       "is_open": true,
       "latitude": 33.6080827,
       "longitude": -7.5152944,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_38",
@@ -761,7 +761,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_39",
@@ -781,7 +781,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_40",
@@ -801,7 +801,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_41",
@@ -821,7 +821,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_42",
@@ -841,7 +841,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_43",
@@ -861,7 +861,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_44",
@@ -881,7 +881,7 @@
       "is_open": true,
       "latitude": 33.57675337620546,
       "longitude": -7.566272983818796,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_45",
@@ -901,7 +901,7 @@
       "is_open": true,
       "latitude": 33.5909461,
       "longitude": -7.5655917,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_46",
@@ -921,7 +921,7 @@
       "is_open": true,
       "latitude": 33.57441737926355,
       "longitude": -7.603021112161207,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_47",
@@ -941,7 +941,7 @@
       "is_open": true,
       "latitude": 33.58859034596572,
       "longitude": -7.577171419194677,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_48",
@@ -961,7 +961,7 @@
       "is_open": true,
       "latitude": 33.5434542,
       "longitude": -7.5962265,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_49",
@@ -981,7 +981,7 @@
       "is_open": true,
       "latitude": 33.58255234952839,
       "longitude": -7.557808205712042,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_50",
@@ -1001,7 +1001,7 @@
       "is_open": true,
       "latitude": 33.5644727,
       "longitude": -7.5978527,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_51",
@@ -1021,7 +1021,7 @@
       "is_open": true,
       "latitude": 33.582571,
       "longitude": -7.5676811,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_52",
@@ -1041,7 +1041,7 @@
       "is_open": true,
       "latitude": 33.5527518,
       "longitude": -7.5700516,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_53",
@@ -1061,7 +1061,7 @@
       "is_open": true,
       "latitude": 33.5525532,
       "longitude": -7.6784791,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_54",
@@ -1081,7 +1081,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_55",
@@ -1101,7 +1101,7 @@
       "is_open": true,
       "latitude": 33.5931879,
       "longitude": -7.6431813,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_56",
@@ -1121,7 +1121,7 @@
       "is_open": true,
       "latitude": 33.5346107,
       "longitude": -7.64023,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_57",
@@ -1141,7 +1141,7 @@
       "is_open": true,
       "latitude": 33.5281998,
       "longitude": -7.6087211,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_58",
@@ -1161,7 +1161,7 @@
       "is_open": true,
       "latitude": 33.55238514057125,
       "longitude": -7.60748878301162,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_59",
@@ -1181,7 +1181,7 @@
       "is_open": true,
       "latitude": 33.5746943,
       "longitude": -7.708619,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_60",
@@ -1201,7 +1201,7 @@
       "is_open": true,
       "latitude": 33.56077702489595,
       "longitude": -7.594756990523901,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_61",
@@ -1221,7 +1221,7 @@
       "is_open": true,
       "latitude": 33.5646874,
       "longitude": -7.639253,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_62",
@@ -1241,7 +1241,7 @@
       "is_open": true,
       "latitude": 33.58238279156429,
       "longitude": -7.580512666703467,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_63",
@@ -1261,7 +1261,7 @@
       "is_open": true,
       "latitude": 33.5929151,
       "longitude": -7.5789379,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_64",
@@ -1281,7 +1281,7 @@
       "is_open": true,
       "latitude": 33.60762660124823,
       "longitude": -7.509332925289149,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_65",
@@ -1301,7 +1301,7 @@
       "is_open": true,
       "latitude": 33.59499946698361,
       "longitude": -7.650780331857008,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_66",
@@ -1321,7 +1321,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "casablanca_67",
@@ -1341,7 +1341,7 @@
       "is_open": true,
       "latitude": 33.55202063560726,
       "longitude": -7.623025264354985,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_1",
@@ -1361,7 +1361,7 @@
       "is_open": true,
       "latitude": 33.98264297417068,
       "longitude": -6.826726291179652,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_2",
@@ -1381,7 +1381,7 @@
       "is_open": true,
       "latitude": 34.01309939328524,
       "longitude": -6.855615101404795,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_3",
@@ -1401,14 +1401,14 @@
       "is_open": true,
       "latitude": 33.9715952,
       "longitude": -6.8498185,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_4",
       "name": "Pharmacie Moderne",
-      "name_ar": "Pharmacie Moderne",
+      "name_ar": "MODERNE",
       "address": "place rabiaa al adaouia (entre marché de l'agdal et résidence kays) Rabat",
-      "address_ar": "place rabiaa al adaouia (entre marché de l'agdal et résidence kays) Rabat",
+      "address_ar": "Place Rabia Al Adaouiyah Agdal Rabat",
       "phone": "+212537772354",
       "city": "Rabat",
       "city_ar": "",
@@ -1421,7 +1421,7 @@
       "is_open": true,
       "latitude": 34.00007127351047,
       "longitude": -6.846878531570397,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_5",
@@ -1441,7 +1441,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_6",
@@ -1461,7 +1461,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_7",
@@ -1481,7 +1481,7 @@
       "is_open": true,
       "latitude": 33.957192,
       "longitude": -6.8831,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_8",
@@ -1501,7 +1501,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_9",
@@ -1521,7 +1521,7 @@
       "is_open": true,
       "latitude": 33.98685273662264,
       "longitude": -6.80802396462632,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_10",
@@ -1541,7 +1541,7 @@
       "is_open": true,
       "latitude": 33.9715904,
       "longitude": -6.8498129,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_11",
@@ -1561,7 +1561,7 @@
       "is_open": true,
       "latitude": 33.99446649072381,
       "longitude": -6.869656140405984,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_12",
@@ -1581,14 +1581,14 @@
       "is_open": true,
       "latitude": 33.976041,
       "longitude": -6.870036,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_13",
       "name": "Pharmacie Ar-rahman",
-      "name_ar": "Pharmacie Ar-rahman",
+      "name_ar": "AR-RAHMAN",
       "address": "15 Bis, Quartier Bouitat, Grp. 20, 10130, Rabat, Rabat 10130",
-      "address_ar": "15 Bis, Quartier Bouitat, Grp. 20, 10130, Rabat, Rabat 10130",
+      "address_ar": "15 Bis quartier bouitat GRP.20 RABAT",
       "phone": "+212537282961",
       "city": "Rabat",
       "city_ar": "",
@@ -1601,7 +1601,7 @@
       "is_open": true,
       "latitude": 33.98615289037892,
       "longitude": -6.882375053724538,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_14",
@@ -1621,7 +1621,7 @@
       "is_open": true,
       "latitude": 33.977412,
       "longitude": -6.889341,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_15",
@@ -1641,7 +1641,7 @@
       "is_open": true,
       "latitude": 34.02100174892051,
       "longitude": -6.821545901329082,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_16",
@@ -1661,7 +1661,7 @@
       "is_open": true,
       "latitude": 33.93714151206019,
       "longitude": -6.884951022657259,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_17",
@@ -1681,7 +1681,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_18",
@@ -1701,7 +1701,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_19",
@@ -1721,7 +1721,7 @@
       "is_open": true,
       "latitude": 33.9812364,
       "longitude": -6.8787214,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_20",
@@ -1741,7 +1741,7 @@
       "is_open": true,
       "latitude": 33.97086999063658,
       "longitude": -6.89436976533629,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "rabat_21",
@@ -1761,7 +1761,7 @@
       "is_open": true,
       "latitude": 34.02267269316271,
       "longitude": -6.828682297710498,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_1",
@@ -1781,7 +1781,7 @@
       "is_open": true,
       "latitude": 31.619088,
       "longitude": -7.993948,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_2",
@@ -1801,7 +1801,7 @@
       "is_open": true,
       "latitude": 31.668984,
       "longitude": -8.03918,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_3",
@@ -1821,7 +1821,7 @@
       "is_open": true,
       "latitude": 31.6016144,
       "longitude": -8.0414801,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_4",
@@ -1841,7 +1841,7 @@
       "is_open": true,
       "latitude": 31.6343658,
       "longitude": -7.9205577,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_5",
@@ -1861,7 +1861,7 @@
       "is_open": true,
       "latitude": 31.632755,
       "longitude": -8.056435,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_6",
@@ -1881,7 +1881,7 @@
       "is_open": true,
       "latitude": 31.657198,
       "longitude": -7.987325,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_7",
@@ -1901,7 +1901,7 @@
       "is_open": true,
       "latitude": 31.674751,
       "longitude": -8.016904,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_8",
@@ -1921,7 +1921,7 @@
       "is_open": true,
       "latitude": 31.632695,
       "longitude": -8.01275,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_9",
@@ -1941,7 +1941,7 @@
       "is_open": true,
       "latitude": 31.58392482956325,
       "longitude": -7.986694424484255,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_10",
@@ -1961,7 +1961,7 @@
       "is_open": true,
       "latitude": 31.621378,
       "longitude": -8.060019,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_11",
@@ -1981,7 +1981,7 @@
       "is_open": true,
       "latitude": 31.663936,
       "longitude": -7.9856631,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_12",
@@ -2001,7 +2001,7 @@
       "is_open": true,
       "latitude": 31.605658,
       "longitude": -7.958283,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_13",
@@ -2021,7 +2021,7 @@
       "is_open": true,
       "latitude": 31.647454,
       "longitude": -8.0480942,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_14",
@@ -2041,7 +2041,7 @@
       "is_open": true,
       "latitude": 31.60164485892136,
       "longitude": -8.04149731907654,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_15",
@@ -2061,7 +2061,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_16",
@@ -2081,7 +2081,7 @@
       "is_open": true,
       "latitude": 31.659623,
       "longitude": -8.008963,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_17",
@@ -2101,7 +2101,7 @@
       "is_open": true,
       "latitude": 31.645958,
       "longitude": -8.016374,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_18",
@@ -2121,7 +2121,7 @@
       "is_open": true,
       "latitude": 31.668984,
       "longitude": -8.03918,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_19",
@@ -2141,7 +2141,7 @@
       "is_open": true,
       "latitude": 31.57452796057738,
       "longitude": -8.062259284362215,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_20",
@@ -2161,7 +2161,7 @@
       "is_open": true,
       "latitude": 31.656299,
       "longitude": -7.996954,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_21",
@@ -2181,7 +2181,7 @@
       "is_open": true,
       "latitude": 31.619503,
       "longitude": -7.983706,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_22",
@@ -2201,7 +2201,7 @@
       "is_open": true,
       "latitude": 31.680036,
       "longitude": -8.05487,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_23",
@@ -2221,7 +2221,7 @@
       "is_open": true,
       "latitude": 31.586522,
       "longitude": -8.050799,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_24",
@@ -2241,7 +2241,7 @@
       "is_open": true,
       "latitude": 31.6135122,
       "longitude": -8.0554237,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_25",
@@ -2261,7 +2261,7 @@
       "is_open": true,
       "latitude": 31.62753914373304,
       "longitude": -7.955641149614336,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_26",
@@ -2281,7 +2281,7 @@
       "is_open": true,
       "latitude": 31.5690692,
       "longitude": -8.0574025,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_27",
@@ -2301,7 +2301,7 @@
       "is_open": true,
       "latitude": 31.57452796057738,
       "longitude": -8.062259284362215,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_28",
@@ -2321,7 +2321,7 @@
       "is_open": true,
       "latitude": 31.666263,
       "longitude": -8.032437,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_29",
@@ -2341,7 +2341,7 @@
       "is_open": true,
       "latitude": 31.632771,
       "longitude": -8.016629,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_30",
@@ -2361,7 +2361,7 @@
       "is_open": true,
       "latitude": 31.637495,
       "longitude": -7.995384,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_31",
@@ -2381,7 +2381,7 @@
       "is_open": true,
       "latitude": 31.680667,
       "longitude": -8.001597,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_32",
@@ -2401,7 +2401,7 @@
       "is_open": true,
       "latitude": 31.637354,
       "longitude": -8.062283,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_33",
@@ -2421,7 +2421,7 @@
       "is_open": true,
       "latitude": 31.648396,
       "longitude": -7.963016,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_34",
@@ -2441,7 +2441,7 @@
       "is_open": true,
       "latitude": 31.595633,
       "longitude": -8.023122,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_35",
@@ -2461,7 +2461,7 @@
       "is_open": true,
       "latitude": 31.6117637,
       "longitude": -8.0161719,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_36",
@@ -2481,7 +2481,7 @@
       "is_open": true,
       "latitude": 31.643428,
       "longitude": -8.012373,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_37",
@@ -2501,7 +2501,7 @@
       "is_open": true,
       "latitude": 31.652414,
       "longitude": -8.031146,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_38",
@@ -2521,7 +2521,7 @@
       "is_open": true,
       "latitude": 31.627735,
       "longitude": -8.046121,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_39",
@@ -2541,7 +2541,7 @@
       "is_open": true,
       "latitude": 31.657291,
       "longitude": -8.01308,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_40",
@@ -2561,7 +2561,7 @@
       "is_open": true,
       "latitude": 31.633067,
       "longitude": -8.005966,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_41",
@@ -2581,7 +2581,7 @@
       "is_open": true,
       "latitude": 31.602352,
       "longitude": -7.968966,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_42",
@@ -2601,7 +2601,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_43",
@@ -2621,7 +2621,7 @@
       "is_open": true,
       "latitude": 31.640146,
       "longitude": -7.999879,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_44",
@@ -2641,7 +2641,7 @@
       "is_open": true,
       "latitude": 31.5944387,
       "longitude": -8.0418518,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_45",
@@ -2661,7 +2661,7 @@
       "is_open": true,
       "latitude": 31.640791,
       "longitude": -8.045228,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_46",
@@ -2681,7 +2681,7 @@
       "is_open": true,
       "latitude": 31.620871,
       "longitude": -8.068384,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_47",
@@ -2701,7 +2701,7 @@
       "is_open": true,
       "latitude": 31.642808,
       "longitude": -7.982746,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_48",
@@ -2721,7 +2721,7 @@
       "is_open": true,
       "latitude": 31.586522,
       "longitude": -8.050799,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "marrakech_49",
@@ -2741,7 +2741,7 @@
       "is_open": true,
       "latitude": 31.6135122,
       "longitude": -8.0554237,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "fes_1",
@@ -2761,7 +2761,7 @@
       "is_open": true,
       "latitude": 34.0246046,
       "longitude": -4.9853791,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "fes_2",
@@ -2781,7 +2781,7 @@
       "is_open": true,
       "latitude": 33.99758546909865,
       "longitude": -5.037196151659959,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "fes_3",
@@ -2801,7 +2801,7 @@
       "is_open": true,
       "latitude": 34.07047513837295,
       "longitude": -4.999773288887459,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "fes_4",
@@ -2821,7 +2821,7 @@
       "is_open": true,
       "latitude": 33.99162625915006,
       "longitude": -5.005333520219796,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "fes_5",
@@ -2841,7 +2841,7 @@
       "is_open": true,
       "latitude": 34.0543389,
       "longitude": -4.95329,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "fes_6",
@@ -2861,7 +2861,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "fes_7",
@@ -2881,7 +2881,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "fes_8",
@@ -2901,7 +2901,7 @@
       "is_open": true,
       "latitude": 34.0405315,
       "longitude": -5.0087831,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "fes_9",
@@ -2921,7 +2921,7 @@
       "is_open": true,
       "latitude": 34.01993875816071,
       "longitude": -5.044872726321201,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "fes_10",
@@ -2941,7 +2941,7 @@
       "is_open": true,
       "latitude": 34.065864956993,
       "longitude": -4.99684534026872,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "fes_11",
@@ -2961,7 +2961,7 @@
       "is_open": true,
       "latitude": 34.00755658792441,
       "longitude": -4.954204138756399,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "fes_12",
@@ -2981,7 +2981,7 @@
       "is_open": true,
       "latitude": 34.0285843,
       "longitude": -4.992224,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_1",
@@ -3001,7 +3001,7 @@
       "is_open": true,
       "latitude": 35.72735297,
       "longitude": -5.76857058,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_2",
@@ -3021,7 +3021,7 @@
       "is_open": true,
       "latitude": 35.73007119,
       "longitude": -5.83945181,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_3",
@@ -3041,7 +3041,7 @@
       "is_open": true,
       "latitude": 35.71692045,
       "longitude": -5.80454773,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_4",
@@ -3061,7 +3061,7 @@
       "is_open": true,
       "latitude": 35.76273016,
       "longitude": -5.83195444,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_5",
@@ -3081,7 +3081,7 @@
       "is_open": true,
       "latitude": 35.77237504,
       "longitude": -5.80538912,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_6",
@@ -3101,7 +3101,7 @@
       "is_open": true,
       "latitude": 35.7478346,
       "longitude": -5.8459135,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_7",
@@ -3121,7 +3121,7 @@
       "is_open": true,
       "latitude": 35.75405978,
       "longitude": -5.81353585,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_8",
@@ -3141,7 +3141,7 @@
       "is_open": true,
       "latitude": 35.78106502,
       "longitude": -5.82378981,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_9",
@@ -3161,7 +3161,7 @@
       "is_open": true,
       "latitude": 35.75614698,
       "longitude": -5.84395011,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_10",
@@ -3181,7 +3181,7 @@
       "is_open": true,
       "latitude": 35.72414394,
       "longitude": -5.79934102,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_11",
@@ -3201,7 +3201,7 @@
       "is_open": true,
       "latitude": 35.76302691,
       "longitude": -5.79347165,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_12",
@@ -3221,7 +3221,7 @@
       "is_open": true,
       "latitude": 35.77954596,
       "longitude": -5.75685332,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_13",
@@ -3241,7 +3241,7 @@
       "is_open": true,
       "latitude": 35.74032161,
       "longitude": -5.86780689,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_14",
@@ -3261,7 +3261,7 @@
       "is_open": true,
       "latitude": 35.7757438,
       "longitude": -5.8014988,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_15",
@@ -3281,7 +3281,7 @@
       "is_open": true,
       "latitude": 35.78096483,
       "longitude": -5.81230537,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_16",
@@ -3301,7 +3301,7 @@
       "is_open": true,
       "latitude": 35.72775346,
       "longitude": -5.84332651,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_17",
@@ -3321,7 +3321,7 @@
       "is_open": true,
       "latitude": 35.73133101,
       "longitude": -5.80691028,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_18",
@@ -3341,7 +3341,7 @@
       "is_open": true,
       "latitude": 35.7560414,
       "longitude": -5.8206842,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_19",
@@ -3361,7 +3361,7 @@
       "is_open": true,
       "latitude": 35.74107946,
       "longitude": -5.83738875,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_20",
@@ -3381,7 +3381,7 @@
       "is_open": true,
       "latitude": 35.75963752,
       "longitude": -5.84954791,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_21",
@@ -3401,7 +3401,7 @@
       "is_open": true,
       "latitude": 35.78019357,
       "longitude": -5.80558657,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_22",
@@ -3421,7 +3421,7 @@
       "is_open": true,
       "latitude": 35.7497595,
       "longitude": -5.79542894,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_23",
@@ -3441,7 +3441,7 @@
       "is_open": true,
       "latitude": 35.741565,
       "longitude": -5.769818,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tanger_24",
@@ -3461,7 +3461,7 @@
       "is_open": true,
       "latitude": 35.77671109,
       "longitude": -5.8280376,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "agadir_1",
@@ -3481,7 +3481,7 @@
       "is_open": true,
       "latitude": 30.42249465389258,
       "longitude": -9.557860236921995,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "agadir_2",
@@ -3501,7 +3501,7 @@
       "is_open": true,
       "latitude": 30.3810622,
       "longitude": -9.5127971,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "agadir_3",
@@ -3521,7 +3521,7 @@
       "is_open": true,
       "latitude": 30.38977354207775,
       "longitude": -9.500648572494537,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "agadir_4",
@@ -3541,7 +3541,7 @@
       "is_open": true,
       "latitude": 30.3985856194578,
       "longitude": -9.53086841221664,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "agadir_5",
@@ -3561,7 +3561,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "agadir_6",
@@ -3581,7 +3581,7 @@
       "is_open": true,
       "latitude": 30.41616033238193,
       "longitude": -9.575782234636883,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "agadir_7",
@@ -3601,7 +3601,7 @@
       "is_open": true,
       "latitude": 30.453347,
       "longitude": -9.655887,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "agadir_8",
@@ -3621,7 +3621,7 @@
       "is_open": true,
       "latitude": 30.46114236986816,
       "longitude": -9.651741630064109,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "agadir_9",
@@ -3641,7 +3641,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "agadir_10",
@@ -3661,7 +3661,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "agadir_11",
@@ -3681,7 +3681,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "agadir_12",
@@ -3701,7 +3701,7 @@
       "is_open": true,
       "latitude": 30.3965547,
       "longitude": -9.5497102,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "agadir_13",
@@ -3721,7 +3721,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "agadir_14",
@@ -3741,7 +3741,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "agadir_15",
@@ -3761,7 +3761,7 @@
       "is_open": true,
       "latitude": 30.4310524,
       "longitude": -9.560984,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "agadir_16",
@@ -3781,7 +3781,7 @@
       "is_open": true,
       "latitude": 30.40722876539529,
       "longitude": -9.59734299575518,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "agadir_17",
@@ -3801,7 +3801,7 @@
       "is_open": true,
       "latitude": 30.42718238813384,
       "longitude": -9.584454193223568,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_1",
@@ -3821,7 +3821,7 @@
       "is_open": true,
       "latitude": 33.90549973335278,
       "longitude": -5.541925619323737,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_2",
@@ -3841,7 +3841,7 @@
       "is_open": true,
       "latitude": 33.92001666667,
       "longitude": -5.492416666667,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_3",
@@ -3861,7 +3861,7 @@
       "is_open": true,
       "latitude": 33.89930276,
       "longitude": -5.480895502344607,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_4",
@@ -3881,7 +3881,7 @@
       "is_open": true,
       "latitude": 33.90392394170043,
       "longitude": -5.573729337955828,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_5",
@@ -3901,7 +3901,7 @@
       "is_open": true,
       "latitude": 33.8689157,
       "longitude": -5.5491455,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_6",
@@ -3921,7 +3921,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_7",
@@ -3941,7 +3941,7 @@
       "is_open": true,
       "latitude": 33.87455644,
       "longitude": -5.576856940231393,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_8",
@@ -3961,7 +3961,7 @@
       "is_open": true,
       "latitude": 33.89482116571826,
       "longitude": -5.536386306779062,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_9",
@@ -3981,7 +3981,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_10",
@@ -4001,7 +4001,7 @@
       "is_open": true,
       "latitude": 33.90056083011524,
       "longitude": -5.458902398570653,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_11",
@@ -4021,7 +4021,7 @@
       "is_open": true,
       "latitude": 33.89683649,
       "longitude": -5.506454150997468,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_12",
@@ -4041,7 +4041,7 @@
       "is_open": true,
       "latitude": 33.894082,
       "longitude": -5.544582,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_13",
@@ -4061,7 +4061,7 @@
       "is_open": true,
       "latitude": 33.899409,
       "longitude": -5.545867,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_14",
@@ -4081,7 +4081,7 @@
       "is_open": true,
       "latitude": 33.9296522,
       "longitude": -5.5009322,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_15",
@@ -4101,7 +4101,7 @@
       "is_open": true,
       "latitude": 33.88371211212992,
       "longitude": -5.59440840311814,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_16",
@@ -4121,7 +4121,7 @@
       "is_open": true,
       "latitude": 33.88233266552042,
       "longitude": -5.53549099989701,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_17",
@@ -4141,7 +4141,7 @@
       "is_open": true,
       "latitude": 33.8948337,
       "longitude": -5.5389366,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_18",
@@ -4161,7 +4161,7 @@
       "is_open": true,
       "latitude": 33.87142629905973,
       "longitude": -5.588216688348792,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "meknes_19",
@@ -4181,7 +4181,7 @@
       "is_open": true,
       "latitude": 33.8948631,
       "longitude": -5.5433626,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "oujda_1",
@@ -4201,7 +4201,7 @@
       "is_open": true,
       "latitude": 34.6753701,
       "longitude": -1.8920376,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "oujda_2",
@@ -4221,7 +4221,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "oujda_3",
@@ -4241,7 +4241,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "oujda_4",
@@ -4261,7 +4261,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "oujda_5",
@@ -4281,7 +4281,7 @@
       "is_open": true,
       "latitude": 34.71973772774759,
       "longitude": -1.931648723183632,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "oujda_6",
@@ -4301,7 +4301,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "kenitra_1",
@@ -4321,7 +4321,7 @@
       "is_open": true,
       "latitude": 34.2627244,
       "longitude": -6.6209935,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "kenitra_2",
@@ -4341,7 +4341,7 @@
       "is_open": true,
       "latitude": 34.2411549,
       "longitude": -6.5484212,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "kenitra_3",
@@ -4361,7 +4361,7 @@
       "is_open": true,
       "latitude": 34.2642323,
       "longitude": -6.6132201,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "kenitra_4",
@@ -4381,7 +4381,7 @@
       "is_open": true,
       "latitude": 34.22706724770345,
       "longitude": -6.539600442327891,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "kenitra_5",
@@ -4401,7 +4401,7 @@
       "is_open": true,
       "latitude": 34.229974,
       "longitude": -6.54464,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tetouan_1",
@@ -4421,7 +4421,7 @@
       "is_open": true,
       "latitude": 35.5682677,
       "longitude": -5.3762061,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tetouan_2",
@@ -4441,7 +4441,7 @@
       "is_open": true,
       "latitude": 35.5694867,
       "longitude": -5.3300876,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tetouan_3",
@@ -4461,7 +4461,7 @@
       "is_open": true,
       "latitude": 35.5745192,
       "longitude": -5.3822627,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "tetouan_4",
@@ -4481,7 +4481,7 @@
       "is_open": true,
       "latitude": 35.5540137109035,
       "longitude": -5.354886810635788,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_1",
@@ -4501,7 +4501,7 @@
       "is_open": true,
       "latitude": 34.0238576,
       "longitude": -6.7733989,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_2",
@@ -4521,7 +4521,7 @@
       "is_open": true,
       "latitude": 34.04376596498555,
       "longitude": -6.825885121158595,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_3",
@@ -4541,7 +4541,7 @@
       "is_open": true,
       "latitude": 34.029536716252,
       "longitude": -6.804054131811383,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_4",
@@ -4561,7 +4561,7 @@
       "is_open": true,
       "latitude": 34.05800818620255,
       "longitude": -6.801438658716661,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_5",
@@ -4581,7 +4581,7 @@
       "is_open": true,
       "latitude": 33.9869707,
       "longitude": -6.7377973,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_6",
@@ -4601,7 +4601,7 @@
       "is_open": true,
       "latitude": 34.08750137224218,
       "longitude": -6.776817902660365,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_7",
@@ -4621,7 +4621,7 @@
       "is_open": true,
       "latitude": 34.076096,
       "longitude": -6.766992,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_8",
@@ -4641,7 +4641,7 @@
       "is_open": true,
       "latitude": 34.06373587375906,
       "longitude": -6.763355634748851,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_9",
@@ -4661,7 +4661,7 @@
       "is_open": true,
       "latitude": 34.04563057685122,
       "longitude": -6.794736167486675,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_10",
@@ -4681,7 +4681,7 @@
       "is_open": true,
       "latitude": 34.0548677879966,
       "longitude": -6.777305933110098,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_11",
@@ -4701,7 +4701,7 @@
       "is_open": true,
       "latitude": 34.0275766,
       "longitude": -6.7648426,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_12",
@@ -4721,7 +4721,7 @@
       "is_open": true,
       "latitude": 34.08404556203119,
       "longitude": -6.771186730083873,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_13",
@@ -4741,7 +4741,7 @@
       "is_open": true,
       "latitude": 34.033362,
       "longitude": -6.7999567,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_14",
@@ -4761,7 +4761,7 @@
       "is_open": true,
       "latitude": 34.06774638518721,
       "longitude": -6.80591391085806,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_15",
@@ -4781,7 +4781,7 @@
       "is_open": true,
       "latitude": 34.00425308925137,
       "longitude": -6.729729990956641,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_16",
@@ -4801,7 +4801,7 @@
       "is_open": true,
       "latitude": 34.05991988139382,
       "longitude": -6.771290894021044,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_17",
@@ -4821,7 +4821,7 @@
       "is_open": true,
       "latitude": 34.0336969,
       "longitude": -6.7708138,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_18",
@@ -4841,7 +4841,7 @@
       "is_open": true,
       "latitude": 34.08432032657971,
       "longitude": -6.78781227741241,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_19",
@@ -4861,7 +4861,7 @@
       "is_open": true,
       "latitude": 34.06193959595504,
       "longitude": -6.782755440495924,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_20",
@@ -4881,7 +4881,7 @@
       "is_open": true,
       "latitude": 34.05563234987603,
       "longitude": -6.775006349661736,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_21",
@@ -4901,7 +4901,7 @@
       "is_open": true,
       "latitude": 34.04078005375104,
       "longitude": -6.784435859102269,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_22",
@@ -4921,7 +4921,7 @@
       "is_open": true,
       "latitude": 34.0238184,
       "longitude": -6.7495494,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sale_23",
@@ -4941,7 +4941,7 @@
       "is_open": true,
       "latitude": 34.0219971,
       "longitude": -6.746070400000001,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "temara_1",
@@ -4961,7 +4961,7 @@
       "is_open": true,
       "latitude": null,
       "longitude": null,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "temara_2",
@@ -4981,7 +4981,7 @@
       "is_open": true,
       "latitude": 33.9168965635054,
       "longitude": -6.920474454036709,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "temara_3",
@@ -5001,7 +5001,7 @@
       "is_open": true,
       "latitude": 33.94054308059239,
       "longitude": -6.89313791446686,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "temara_4",
@@ -5021,7 +5021,7 @@
       "is_open": true,
       "latitude": 33.93261318511482,
       "longitude": -6.898065132427218,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "temara_5",
@@ -5041,7 +5041,7 @@
       "is_open": true,
       "latitude": 33.92325176645529,
       "longitude": -6.897849928583097,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "mohammedia_1",
@@ -5061,7 +5061,7 @@
       "is_open": true,
       "latitude": 33.6780268,
       "longitude": -7.388586,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "mohammedia_2",
@@ -5081,7 +5081,7 @@
       "is_open": true,
       "latitude": 33.6796036,
       "longitude": -7.3935224,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "mohammedia_3",
@@ -5101,7 +5101,7 @@
       "is_open": true,
       "latitude": 33.6926994,
       "longitude": -7.3735545,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "mohammedia_4",
@@ -5121,7 +5121,7 @@
       "is_open": true,
       "latitude": 33.6864506,
       "longitude": -7.4076077,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "mohammedia_5",
@@ -5141,7 +5141,7 @@
       "is_open": true,
       "latitude": 33.71131,
       "longitude": -7.3565803,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "mohammedia_6",
@@ -5161,7 +5161,7 @@
       "is_open": true,
       "latitude": 33.6957445,
       "longitude": -7.3735365,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "mohammedia_7",
@@ -5181,7 +5181,7 @@
       "is_open": true,
       "latitude": 33.701999,
       "longitude": -7.40086,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "mohammedia_8",
@@ -5201,7 +5201,7 @@
       "is_open": true,
       "latitude": 33.7021934,
       "longitude": -7.3568678,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "mohammedia_9",
@@ -5221,7 +5221,7 @@
       "is_open": true,
       "latitude": 33.6780268,
       "longitude": -7.388586,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "mohammedia_10",
@@ -5241,7 +5241,7 @@
       "is_open": true,
       "latitude": 33.7005821,
       "longitude": -7.3906845,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "mohammedia_11",
@@ -5261,7 +5261,7 @@
       "is_open": true,
       "latitude": 33.6901999,
       "longitude": -7.3810342,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "mohammedia_12",
@@ -5281,7 +5281,7 @@
       "is_open": true,
       "latitude": 33.6930442,
       "longitude": -7.4073467,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "mohammedia_13",
@@ -5301,7 +5301,7 @@
       "is_open": true,
       "latitude": 33.6926994,
       "longitude": -7.3735545,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "mohammedia_14",
@@ -5321,7 +5321,7 @@
       "is_open": true,
       "latitude": 33.7078153,
       "longitude": -7.3965615,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "mohammedia_15",
@@ -5341,7 +5341,7 @@
       "is_open": true,
       "latitude": 33.7113056,
       "longitude": -7.354,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "mohammedia_16",
@@ -5361,7 +5361,7 @@
       "is_open": true,
       "latitude": 33.6957445,
       "longitude": -7.3735365,
-      "verified_at": "2026-12-17 15:15"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "el-jadida_1",
@@ -5381,7 +5381,7 @@
       "is_open": true,
       "latitude": 33.25516451877905,
       "longitude": -8.517539489173176,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "el-jadida_2",
@@ -5401,7 +5401,7 @@
       "is_open": true,
       "latitude": 33.2286301,
       "longitude": -8.5199288,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "el-jadida_3",
@@ -5421,7 +5421,7 @@
       "is_open": true,
       "latitude": 33.23059021634104,
       "longitude": -8.527464486853367,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "el-jadida_4",
@@ -5441,7 +5441,7 @@
       "is_open": true,
       "latitude": 33.25726411519258,
       "longitude": -8.505831434798631,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "el-jadida_5",
@@ -5461,7 +5461,7 @@
       "is_open": true,
       "latitude": 33.2188737,
       "longitude": -8.4920377,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "el-jadida_6",
@@ -5481,7 +5481,7 @@
       "is_open": true,
       "latitude": 33.2376084,
       "longitude": -8.4915287,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "el-jadida_7",
@@ -5501,7 +5501,7 @@
       "is_open": true,
       "latitude": 33.2292986,
       "longitude": -8.5126436,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "el-jadida_8",
@@ -5521,7 +5521,7 @@
       "is_open": true,
       "latitude": 33.2355511,
       "longitude": -8.4791019,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "el-jadida_9",
@@ -5541,7 +5541,7 @@
       "is_open": true,
       "latitude": 33.2377183,
       "longitude": -8.5311399,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "el-jadida_10",
@@ -5561,7 +5561,7 @@
       "is_open": true,
       "latitude": 33.2431718,
       "longitude": -8.5311348,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "el-jadida_11",
@@ -5581,7 +5581,7 @@
       "is_open": true,
       "latitude": 33.2329179,
       "longitude": -8.5353592,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "el-jadida_12",
@@ -5601,7 +5601,7 @@
       "is_open": true,
       "latitude": 33.2414166,
       "longitude": -8.5040969,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "el-jadida_13",
@@ -5621,7 +5621,7 @@
       "is_open": true,
       "latitude": 33.2316326,
       "longitude": -8.5007116,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "el-jadida_14",
@@ -5641,7 +5641,7 @@
       "is_open": true,
       "latitude": 33.2316326,
       "longitude": -8.5007116,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "safi_1",
@@ -5661,7 +5661,7 @@
       "is_open": true,
       "latitude": 32.2952949,
       "longitude": -9.2320183,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "safi_2",
@@ -5681,7 +5681,7 @@
       "is_open": true,
       "latitude": 32.2758585,
       "longitude": -9.2282729,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "safi_3",
@@ -5701,7 +5701,7 @@
       "is_open": true,
       "latitude": 32.2713865,
       "longitude": -9.2479307,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "safi_4",
@@ -5721,7 +5721,7 @@
       "is_open": true,
       "latitude": 32.3008151,
       "longitude": -9.2272033,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "safi_5",
@@ -5741,7 +5741,7 @@
       "is_open": true,
       "latitude": 32.3008151,
       "longitude": -9.2272033,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "safi_6",
@@ -5761,7 +5761,7 @@
       "is_open": true,
       "latitude": 32.2550558,
       "longitude": -9.252031600000002,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "safi_7",
@@ -5781,7 +5781,7 @@
       "is_open": true,
       "latitude": 32.2713865,
       "longitude": -9.2479307,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "beni-mellal_1",
@@ -5801,7 +5801,7 @@
       "is_open": true,
       "latitude": 32.35450042174627,
       "longitude": -6.360466720052684,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "beni-mellal_2",
@@ -5821,7 +5821,7 @@
       "is_open": true,
       "latitude": 32.32319639772459,
       "longitude": -6.367213826449831,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "nador_1",
@@ -5841,7 +5841,7 @@
       "is_open": true,
       "latitude": 35.1713204,
       "longitude": -2.922054,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "nador_2",
@@ -5861,7 +5861,7 @@
       "is_open": true,
       "latitude": 35.1619745,
       "longitude": -2.964777,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "nador_3",
@@ -5881,7 +5881,7 @@
       "is_open": true,
       "latitude": 35.1835113,
       "longitude": -2.936325,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "nador_4",
@@ -5901,7 +5901,7 @@
       "is_open": true,
       "latitude": 35.1795845,
       "longitude": -2.9271141,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "nador_5",
@@ -5921,7 +5921,7 @@
       "is_open": true,
       "latitude": 35.1624184,
       "longitude": -2.9239931,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "nador_6",
@@ -5941,7 +5941,7 @@
       "is_open": true,
       "latitude": 35.1658125,
       "longitude": -2.9533125,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "nador_7",
@@ -5961,7 +5961,7 @@
       "is_open": true,
       "latitude": 35.1543873,
       "longitude": -2.9834582,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "nador_8",
@@ -5981,7 +5981,7 @@
       "is_open": true,
       "latitude": 35.1629445,
       "longitude": -2.9757236,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "khouribga_1",
@@ -6001,7 +6001,7 @@
       "is_open": true,
       "latitude": 32.88616715292646,
       "longitude": -6.92187401058959,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "khouribga_2",
@@ -6021,7 +6021,7 @@
       "is_open": true,
       "latitude": 32.8983645,
       "longitude": -6.923715,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "khouribga_3",
@@ -6041,7 +6041,7 @@
       "is_open": true,
       "latitude": 32.9001484,
       "longitude": -6.9317759,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "khouribga_4",
@@ -6061,7 +6061,7 @@
       "is_open": true,
       "latitude": 32.868716,
       "longitude": -6.8988297,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "khouribga_5",
@@ -6081,7 +6081,7 @@
       "is_open": true,
       "latitude": 32.8904948,
       "longitude": -6.9217496,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "khouribga_6",
@@ -6101,7 +6101,7 @@
       "is_open": true,
       "latitude": 32.8985609,
       "longitude": -6.9031875,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "khouribga_7",
@@ -6121,7 +6121,7 @@
       "is_open": true,
       "latitude": 32.893367,
       "longitude": -6.893134,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "khouribga_8",
@@ -6141,7 +6141,7 @@
       "is_open": true,
       "latitude": 32.9001484,
       "longitude": -6.9317759,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "settat_1",
@@ -6161,7 +6161,7 @@
       "is_open": true,
       "latitude": 32.9822109716953,
       "longitude": -7.604594145173236,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "settat_2",
@@ -6181,7 +6181,7 @@
       "is_open": true,
       "latitude": 33.0035628,
       "longitude": -7.6391989,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "settat_3",
@@ -6201,7 +6201,7 @@
       "is_open": true,
       "latitude": 33.0043079,
       "longitude": -7.6093852,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "settat_4",
@@ -6221,7 +6221,7 @@
       "is_open": true,
       "latitude": 32.9924242,
       "longitude": -7.6222665,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "settat_5",
@@ -6241,7 +6241,7 @@
       "is_open": true,
       "latitude": 32.9924242,
       "longitude": -7.6222665,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "berrechid_1",
@@ -6261,7 +6261,7 @@
       "is_open": true,
       "latitude": 33.2668385,
       "longitude": -7.5840525,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "berrechid_2",
@@ -6281,7 +6281,7 @@
       "is_open": true,
       "latitude": 33.281874,
       "longitude": -7.590798,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "berrechid_3",
@@ -6301,7 +6301,7 @@
       "is_open": true,
       "latitude": 33.270982,
       "longitude": -7.584739,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "berrechid_4",
@@ -6321,7 +6321,7 @@
       "is_open": true,
       "latitude": 33.2667082,
       "longitude": -7.5759617,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "khemisset_1",
@@ -6341,7 +6341,7 @@
       "is_open": true,
       "latitude": 33.829511,
       "longitude": -6.0803312,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "laayoune_1",
@@ -6361,7 +6361,7 @@
       "is_open": true,
       "latitude": 27.13553834757197,
       "longitude": -13.20233647504235,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "laayoune_2",
@@ -6381,7 +6381,7 @@
       "is_open": true,
       "latitude": 27.13466421208342,
       "longitude": -13.17806340986884,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "laayoune_3",
@@ -6401,7 +6401,7 @@
       "is_open": true,
       "latitude": 27.15104119985433,
       "longitude": -13.20208460788298,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "laayoune_4",
@@ -6421,7 +6421,7 @@
       "is_open": true,
       "latitude": 27.1358974,
       "longitude": -13.1577041,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "dakhla_1",
@@ -6441,7 +6441,7 @@
       "is_open": true,
       "latitude": 23.69653117098187,
       "longitude": -15.9347478356745,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "guelmim_1",
@@ -6461,7 +6461,7 @@
       "is_open": true,
       "latitude": 28.9883329,
       "longitude": -10.0518772,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "guelmim_2",
@@ -6481,7 +6481,7 @@
       "is_open": true,
       "latitude": 28.9867074,
       "longitude": -10.0583227,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "guelmim_3",
@@ -6501,7 +6501,7 @@
       "is_open": true,
       "latitude": 28.98856666667,
       "longitude": -10.04983333333,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "guelmim_4",
@@ -6521,7 +6521,7 @@
       "is_open": true,
       "latitude": 28.9814188,
       "longitude": -10.0581098,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "taza_1",
@@ -6541,7 +6541,7 @@
       "is_open": true,
       "latitude": 34.2095328,
       "longitude": -4.0151668,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "taza_2",
@@ -6561,7 +6561,7 @@
       "is_open": true,
       "latitude": 34.2182632,
       "longitude": -3.9990023,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "taza_3",
@@ -6581,7 +6581,7 @@
       "is_open": true,
       "latitude": 34.2135808,
       "longitude": -4.0110065,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "errachidia_1",
@@ -6601,7 +6601,7 @@
       "is_open": true,
       "latitude": 31.9308714,
       "longitude": -4.4225803,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "errachidia_2",
@@ -6621,7 +6621,7 @@
       "is_open": true,
       "latitude": 31.9138046,
       "longitude": -4.4464837,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "errachidia_3",
@@ -6641,7 +6641,7 @@
       "is_open": true,
       "latitude": 31.9398362,
       "longitude": -4.4503766,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "ouarzazate_1",
@@ -6661,7 +6661,7 @@
       "is_open": true,
       "latitude": 30.9283211,
       "longitude": -6.8993496,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "ouarzazate_2",
@@ -6681,7 +6681,7 @@
       "is_open": true,
       "latitude": 30.9335221,
       "longitude": -6.9369512,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "ouarzazate_3",
@@ -6701,7 +6701,7 @@
       "is_open": true,
       "latitude": 30.9262178,
       "longitude": -6.9168512,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "essaouira_1",
@@ -6761,7 +6761,7 @@
       "is_open": true,
       "latitude": 35.2392269,
       "longitude": -3.9274829,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "al-hoceima_2",
@@ -6781,7 +6781,7 @@
       "is_open": true,
       "latitude": 35.24795690416183,
       "longitude": -3.936425395700831,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "berkane_1",
@@ -6801,7 +6801,7 @@
       "is_open": true,
       "latitude": 34.9347358,
       "longitude": -2.3310269,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "berkane_2",
@@ -6821,7 +6821,7 @@
       "is_open": true,
       "latitude": 34.9179474,
       "longitude": -2.3217289,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sidi-kacem_1",
@@ -6841,7 +6841,7 @@
       "is_open": true,
       "latitude": 34.2260172,
       "longitude": -5.7129164,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sidi-kacem_2",
@@ -6861,7 +6861,7 @@
       "is_open": true,
       "latitude": 34.216667,
       "longitude": -5.7,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sidi-slimane_1",
@@ -6881,7 +6881,7 @@
       "is_open": true,
       "latitude": 34.2536055,
       "longitude": -5.9130963,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     },
     {
       "id": "sidi-slimane_2",
@@ -6901,7 +6901,7 @@
       "is_open": true,
       "latitude": 34.2527065,
       "longitude": -5.9169654,
-      "verified_at": "2026-12-17 15:16"
+      "verified_at": "2026-12-17 22:59"
     }
   ]
 }
